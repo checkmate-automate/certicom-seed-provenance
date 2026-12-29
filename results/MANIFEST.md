@@ -4,7 +4,7 @@ Retained outputs, the script that produces each, and SHA-256 prefix. Files marke
 
 | File | Produced by | SHA-256 |
 |---|---|---|
-| `data/results.txt` | `code/build_graph.py` | 2bd0bf3fccf5c7cf… |
+| `data/results.txt` | `code/build_graph.py` | 4725c93c8c963f6e… |
 | `data/provenance.graphml` | `code/build_graph.py` | e33af5ed77895057… |
 | `data/provenance.dot` | `code/build_graph.py` | 0a66a1f7f2cbf44e… |
 | `data/near_seed_edges.csv` | `code/build_graph.py` | c41ed1259ff434b7… |
