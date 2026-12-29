@@ -63,4 +63,4 @@ this generator in any reading tried.
 
 ## Write-up
 
-`KEA-rand-note.pdf` / `KEA-rand-note.md` — the full note (29 Dec 2026): the four KEA exponents are the first twenty outputs of an unseeded 4.3BSD rand(), dealt round-robin. Reproduce with `python3 lcg_identify.py` (stage 1 and stage 2 checks) or the ten-line script in the note. The Claude Doc is the editable master.
+`KEA-rand-note.pdf` / `KEA-rand-note.md` — the full note (29 Dec 2026): the four KEA exponents are the first twenty outputs of an unseeded full-state `rand()` (the 4.xBSD / Ultrix / DEC C variant that returns the whole 31-bit state, not the `>>16` one), dealt round-robin. Reproduce with `python3 lcg_identify.py` (stage 1 and stage 2 checks) or the ten-line script in the note. The Claude Doc is the editable master.

@@ -161,6 +161,6 @@ MIT for the code and text written for this repository — see `LICENSE` and `LIC
 ## KEA test vector (`kea/`)
 
 A separate result reached through the same provenance methods: the four 160-bit exponents in the NSA's 1998 SKIPJACK/KEA
-test vector are the first twenty outputs of an unseeded 4.3BSD `rand()`, dealt round-robin one 32-bit word per call.
+test vector are the first twenty outputs of an unseeded full-state `rand()` (4.xBSD, SunOS 4, Ultrix, DEC C on OpenVMS all share it), dealt round-robin one 32-bit word per call.
 `kea/lcg_identify.py` derives and asserts it (stage 1: per-value LCG solve; stage 2: the rand() chain); `kea/KEA-rand-note.pdf`
 is the write-up; `kea/qseed/` tests the KEA DSS seed against the same stream (negative). No security impact.
