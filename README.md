@@ -62,10 +62,17 @@ results/   manifest of retained outputs
 
 ## Reproduce
 
-Python 3 with SymPy and NetworkX; a C++17 compiler with OpenSSL (and carry-less
-multiply support) for the binary-field point counting; `openssl` on PATH;
-`rsvg-convert` (librsvg) for the PNG figures. Tested with Python 3.13, g++ 13,
-OpenSSL 3.0, SymPy 1.14, NetworkX 3.7.
+Python 3 with the packages in `requirements.txt` (SymPy, NetworkX, lxml,
+cypari2); PARI/GP development headers for cypari2, used by the independent
+cardinality cross-check; a C++17 compiler with OpenSSL (and carry-less multiply
+support) for the binary-field point counting; `openssl` on PATH; `rsvg-convert`
+(librsvg) for the PNG figures. Tested with Python 3.13, g++ 13, OpenSSL 3.0,
+SymPy 1.14, NetworkX 3.6.1, lxml 6.2.
+
+NetworkX and lxml are both pinned because `data/provenance.graphml` is compared
+byte for byte by `tests/run_controls.sh`: `nx.write_graphml` dispatches to lxml
+when it is installed and to ElementTree, which indents differently, when it is
+not, and NetworkX 3.7 serialises GraphML differently again.
 
 `sh tests/run_controls.sh` rebuilds everything that takes under about ten
 minutes and asserts each output equals the file shipped in `data/`, `audit/` or
