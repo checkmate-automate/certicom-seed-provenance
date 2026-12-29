@@ -1,0 +1,10 @@
+# compiled binaries
+certicom_sieve
+certicom_schoof
+certicom_bsgs
+certicom_schoof97
+certicom_bsgs97
+audit/public_challenge_audit/audit
+*.o
+__pycache__/
+*.pyc

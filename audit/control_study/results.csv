@@ -1,0 +1,15 @@
+name,known_key_verified,P_seed_reconstructed,Q_seed_reconstructed,candidate_values,scalar_matches,P_valid_preceding_32,Q_valid_preceding_32
+ECC2-79,True,True,True,2756,0,19,13
+ECC2-89,True,True,True,2756,0,15,13
+ECC2-97,True,True,True,2756,0,16,20
+ECC2K-95,True,True,True,2756,0,21,21
+ECC2-109,True,True,True,2756,0,15,21
+ECC2K-108,True,True,True,2756,0,19,18
+ECCp-79,True,True,True,2756,0,18,20
+ECCp-89,True,True,True,2756,0,16,19
+ECCp-97,True,True,True,2756,0,12,10
+ECCp-109,True,True,True,2756,0,17,12
+ECCp-131,False,True,True,2756,not tested,11,12
+ECCp-239,False,True,True,2756,not tested,14,19
+ECC2-131,False,True,True,2756,not tested,13,21
+ECC2K-130,False,True,True,2756,not tested,22,15

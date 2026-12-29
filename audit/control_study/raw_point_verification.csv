@@ -1,0 +1,5 @@
+curve,role,exact_cofactor_point,raw_y_even,raw_y_smaller_integer
+ECC2-131,P,True,True,False
+ECC2-131,Q,True,True,False
+ECC2K-130,P,True,False,False
+ECC2K-130,Q,True,True,True

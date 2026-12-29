@@ -1,0 +1,34 @@
+ECC2-79 control True derivation [True, True] scalar set 2756 hits 0 predecessors [19, 13]
+ECC2-89 control True derivation [True, True] scalar set 2756 hits 0 predecessors [15, 13]
+ECC2-97 control True derivation [True, True] scalar set 2756 hits 0 predecessors [16, 20]
+ECC2K-95 control True derivation [True, True] scalar set 2756 hits 0 predecessors [21, 21]
+ECC2-109 control True derivation [True, True] scalar set 2756 hits 0 predecessors [15, 21]
+ECC2K-108 control True derivation [True, True] scalar set 2756 hits 0 predecessors [19, 18]
+ECCp-79 control True derivation [True, True] scalar set 2756 hits 0 predecessors [18, 20]
+ECCp-89 control True derivation [True, True] scalar set 2756 hits 0 predecessors [16, 19]
+ECCp-97 control True derivation [True, True] scalar set 2756 hits 0 predecessors [12, 10]
+ECCp-109 control True derivation [True, True] scalar set 2756 hits 0 predecessors [17, 12]
+ECCp-131 control False derivation [True, True] scalar set 2756 hits None predecessors [11, 12]
+ECCp-239 control False derivation [True, True] scalar set 2756 hits None predecessors [14, 19]
+ECC2-131 control False derivation [True, True] scalar set 2756 hits None predecessors [13, 21]
+ECC2K-130 control False derivation [True, True] scalar set 2756 hits None predecessors [22, 15]
+doc ECCp-163 P True False
+doc ECCp-163 Q True False
+doc ECCp-191 P True False
+doc ECCp-191 Q True False
+doc ECCp-239 P True False
+doc ECCp-239 Q True False
+doc ECCp-359 P True False
+doc ECCp-359 Q True False
+path ECC2-79:P ECC2K-95:P delta 7 valid offsets [1, 2, 4, 5, 6, 7]
+path ECC2-238:Q ECC2-97:Q delta 1 valid offsets [1]
+path ECC2-353:P ECC2-109:P delta 12 valid offsets [0, 1, 3, 6, 7, 8, 10, 12]
+path ECC2-353:Q ECC2-109:Q delta 3 valid offsets [1, 3]
+raw ECC2-131 P True
+raw ECC2-131 Q True
+raw ECC2K-130 P True
+raw ECC2K-130 Q True
+target ECCp-131 36 0
+target ECCp-239 36 0
+target ECC2-131 36 0
+target ECC2K-130 36 0

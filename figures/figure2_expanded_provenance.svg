@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1857" viewBox="0 0 1500 1857" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#1c2d41}.title{font-size:31px;font-weight:700}.sub{font-size:17px;fill:#506177}.label{font-size:15px;font-weight:700}.role{font-size:15px;font-weight:600}.small{font-size:14px;fill:#51657a}</style>
+<text x="30" y="45" class="title" text-anchor="start">Expanded provenance | exact links and edited-flank families</text>
+<text x="30" y="75" class="sub" text-anchor="start">16 groups · 37 connected seed roles · amber lines are structural similarity, not recovered derivation</text>
+<rect x="30" y="115" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="141" class="label" text-anchor="start">Group 01</text>
+<rect x="160" y="159" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="179" class="role" text-anchor="middle">ECC2-109:E</text>
+<rect x="160" y="224" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="244" class="role" text-anchor="middle">ECC2K-163:P</text>
+<rect x="160" y="289" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="309" class="role" text-anchor="middle">ECC2K-95:Q</text>
+<path d="M 160 174 H 145 V 239 H 160" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="337" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-109:E ↔ ECC2K-163:P: Δ=0</text>
+<path d="M 370 174 H 397 V 304 H 370" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="352" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-109:E ↔ ECC2K-95:Q: Δ=1</text>
+<path d="M 160 239 H 121 V 304 H 160" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="367" font-size="12" fill="#244b80" style="fill:#244b80">ECC2K-163:P ↔ ECC2K-95:Q: Δ=1</text>
+<rect x="520" y="115" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="141" class="label" text-anchor="start">Group 02</text>
+<rect x="650" y="159" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="179" class="role" text-anchor="middle">ECC2-109:Q</text>
+<rect x="650" y="224" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="244" class="role" text-anchor="middle">ECC2-353:Q</text>
+<rect x="650" y="289" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="309" class="role" text-anchor="middle">ECC2K-108:Q</text>
+<path d="M 650 174 H 635 V 239 H 650" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="535" y="337" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-109:Q ↔ ECC2-353:Q: Δ=3</text>
+<path d="M 860 174 H 887 V 304 H 860" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="535" y="352" font-size="12" fill="#aa6400" style="fill:#aa6400">ECC2-109:Q ↔ ECC2K-108:Q: 60-bit shared flank</text>
+<path d="M 650 239 H 611 V 304 H 650" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="535" y="367" font-size="12" fill="#aa6400" style="fill:#aa6400">ECC2-353:Q ↔ ECC2K-108:Q: 60-bit shared flank</text>
+<rect x="1010" y="115" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="141" class="label" text-anchor="start">Group 03</text>
+<rect x="1140" y="159" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="179" class="role" text-anchor="middle">ECC2-163:E</text>
+<rect x="1140" y="224" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="244" class="role" text-anchor="middle">c2pnb163v1:E</text>
+<rect x="1140" y="289" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="309" class="role" text-anchor="middle">sect113r2:E</text>
+<path d="M 1140 174 H 1125 V 239 H 1140" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="1025" y="337" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-163:E ↔ c2pnb163v1:E: Δ=0</text>
+<path d="M 1350 174 H 1377 V 304 H 1350" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="1025" y="352" font-size="12" fill="#aa6400" style="fill:#aa6400">ECC2-163:E ↔ sect113r2:E: 76-bit shared flank</text>
+<path d="M 1140 239 H 1101 V 304 H 1140" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="1025" y="367" font-size="12" fill="#aa6400" style="fill:#aa6400">c2pnb163v1:E ↔ sect113r2:E: 76-bit shared flank</text>
+<rect x="30" y="395" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="421" class="label" text-anchor="start">Group 04</text>
+<rect x="160" y="439" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="459" class="role" text-anchor="middle">ECC2-353:E</text>
+<rect x="160" y="504" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="524" class="role" text-anchor="middle">ECC2-97:E</text>
+<rect x="160" y="569" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="589" class="role" text-anchor="middle">c2tnb359v1:E</text>
+<path d="M 160 454 H 145 V 519 H 160" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="617" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-353:E ↔ ECC2-97:E: Δ=2</text>
+<path d="M 370 454 H 397 V 584 H 370" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="632" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-353:E ↔ c2tnb359v1:E: Δ=0</text>
+<path d="M 160 519 H 121 V 584 H 160" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="647" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-97:E ↔ c2tnb359v1:E: Δ=2</text>
+<rect x="520" y="395" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="421" class="label" text-anchor="start">Group 05</text>
+<rect x="650" y="439" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="459" class="role" text-anchor="middle">ECC2-79:P</text>
+<rect x="650" y="504" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="524" class="role" text-anchor="middle">ECC2K-95:P</text>
+<rect x="650" y="569" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="589" class="role" text-anchor="middle">c2pnb163v3:E</text>
+<path d="M 650 454 H 635 V 519 H 650" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="535" y="617" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-79:P ↔ ECC2K-95:P: Δ=7</text>
+<path d="M 860 454 H 887 V 584 H 860" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="535" y="632" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-79:P ↔ c2pnb163v3:E: Δ=7</text>
+<path d="M 650 519 H 611 V 584 H 650" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="535" y="647" font-size="12" fill="#244b80" style="fill:#244b80">ECC2K-95:P ↔ c2pnb163v3:E: Δ=0</text>
+<rect x="1010" y="395" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="421" class="label" text-anchor="start">Group 06</text>
+<rect x="1140" y="439" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="459" class="role" text-anchor="middle">ECC2-109:P</text>
+<rect x="1140" y="504" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="524" class="role" text-anchor="middle">ECC2-353:P</text>
+<path d="M 1140 454 H 1125 V 519 H 1140" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="1025" y="550" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-109:P ↔ ECC2-353:P: Δ=12</text>
+<rect x="30" y="675" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="701" class="label" text-anchor="start">Group 07</text>
+<rect x="160" y="719" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="739" class="role" text-anchor="middle">ECC2-191:E</text>
+<rect x="160" y="784" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="804" class="role" text-anchor="middle">c2tnb191v1:E</text>
+<path d="M 160 734 H 145 V 799 H 160" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="45" y="830" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-191:E ↔ c2tnb191v1:E: Δ=0</text>
+<rect x="520" y="675" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="701" class="label" text-anchor="start">Group 08</text>
+<rect x="650" y="719" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="739" class="role" text-anchor="middle">ECC2-238:E</text>
+<rect x="650" y="784" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="804" class="role" text-anchor="middle">c2tnb239v1:E</text>
+<path d="M 650 734 H 635 V 799 H 650" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="535" y="830" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-238:E ↔ c2tnb239v1:E: Δ=0</text>
+<rect x="1010" y="675" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="701" class="label" text-anchor="start">Group 09</text>
+<rect x="1140" y="719" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="739" class="role" text-anchor="middle">ECC2-238:Q</text>
+<rect x="1140" y="784" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="804" class="role" text-anchor="middle">ECC2-97:Q</text>
+<path d="M 1140 734 H 1125 V 799 H 1140" fill="none" stroke="#244b80" stroke-width="1.7"/>
+<text x="1025" y="830" font-size="12" fill="#244b80" style="fill:#244b80">ECC2-238:Q ↔ ECC2-97:Q: Δ=1</text>
+<rect x="30" y="955" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="981" class="label" text-anchor="start">Group 10</text>
+<rect x="160" y="999" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1019" class="role" text-anchor="middle">ECCp-109:P</text>
+<rect x="160" y="1064" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1084" class="role" text-anchor="middle">ECCp-79:E</text>
+<path d="M 160 1014 H 145 V 1079 H 160" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="45" y="1110" font-size="12" fill="#aa6400" style="fill:#aa6400">ECCp-109:P ↔ ECCp-79:E: 80-bit shared flank</text>
+<rect x="520" y="955" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="981" class="label" text-anchor="start">Group 11</text>
+<rect x="650" y="999" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="1019" class="role" text-anchor="middle">ECCp-131:P</text>
+<rect x="650" y="1064" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="1084" class="role" text-anchor="middle">ECCp-239:P</text>
+<path d="M 650 1014 H 635 V 1079 H 650" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="535" y="1110" font-size="12" fill="#aa6400" style="fill:#aa6400">ECCp-131:P ↔ ECCp-239:P: 84-bit shared flank</text>
+<rect x="1010" y="955" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="981" class="label" text-anchor="start">Group 12</text>
+<rect x="1140" y="999" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="1019" class="role" text-anchor="middle">ECCp-131:Q</text>
+<rect x="1140" y="1064" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="1084" class="role" text-anchor="middle">ECCp-239:Q</text>
+<path d="M 1140 1014 H 1125 V 1079 H 1140" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="1025" y="1110" font-size="12" fill="#aa6400" style="fill:#aa6400">ECCp-131:Q ↔ ECCp-239:Q: 80-bit shared flank</text>
+<rect x="30" y="1235" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="1261" class="label" text-anchor="start">Group 13</text>
+<rect x="160" y="1279" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1299" class="role" text-anchor="middle">ECCp-191:P</text>
+<rect x="160" y="1344" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1364" class="role" text-anchor="middle">ECCp-79:Q</text>
+<path d="M 160 1294 H 145 V 1359 H 160" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="45" y="1390" font-size="12" fill="#aa6400" style="fill:#aa6400">ECCp-191:P ↔ ECCp-79:Q: 84-bit shared flank</text>
+<rect x="520" y="1235" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="1261" class="label" text-anchor="start">Group 14</text>
+<rect x="650" y="1279" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="1299" class="role" text-anchor="middle">ECCp-359:Q</text>
+<rect x="650" y="1344" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="755" y="1364" class="role" text-anchor="middle">c2pnb163v2:E</text>
+<path d="M 650 1294 H 635 V 1359 H 650" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="535" y="1390" font-size="12" fill="#aa6400" style="fill:#aa6400">ECCp-359:Q ↔ c2pnb163v2:E: 80-bit shared flank</text>
+<rect x="1010" y="1235" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="1261" class="label" text-anchor="start">Group 15</text>
+<rect x="1140" y="1279" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="1299" class="role" text-anchor="middle">sect131r1:E</text>
+<rect x="1140" y="1344" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="1245" y="1364" class="role" text-anchor="middle">sect131r2:E</text>
+<path d="M 1140 1294 H 1125 V 1359 H 1140" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="1025" y="1390" font-size="12" fill="#aa6400" style="fill:#aa6400">sect131r1:E ↔ sect131r2:E: flank Δ=1</text>
+<rect x="30" y="1515" width="470" height="267" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="1541" class="label" text-anchor="start">Group 16</text>
+<rect x="160" y="1559" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1579" class="role" text-anchor="middle">sect163r1:E</text>
+<rect x="160" y="1624" width="210" height="29" rx="10" fill="#f2f6fa" stroke="#a9bacb"/>
+<text x="265" y="1644" class="role" text-anchor="middle">sect193r2:E</text>
+<path d="M 160 1574 H 145 V 1639 H 160" fill="none" stroke="#aa6400" stroke-width="1.7"/>
+<text x="45" y="1670" font-size="12" fill="#aa6400" style="fill:#aa6400">sect163r1:E ↔ sect193r2:E: 68-bit shared flank</text>
+<text x="30" y="1829" class="small" text-anchor="start">Exact comparisons and hash witnesses are in the accompanying CSV and GraphML. Unconnected seeds are retained in the machine-readable graph.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkZWUzYzc4MS0yMTcxLTRhMTEtOTY0Yi0zNmFjYzdiODBlYjAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOEeVYsTMp+xYXH2Q+55ZPoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYjExMWRiZC0wZmFhLTQ5ODMtOGYwMy0zZmI5OTQ3ZTdhYWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/52/SMdZo09Ts846IlvmDgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggl8cJ9B/wfa0CPZcp76RcvridwnsMaM+lYxxaTuHpQqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPB4bJNVYYprFoq5F6lSUFoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKiRsBeNSekCQ2Ue91howBAxa6cMjth8H8+Xq5M4A4OIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTpkZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRlZTNjNzgxLTIxNzEtNGExMS05NjRiLTM2YWNjN2I4MGViMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRkY2M4M2YxLTYyOTUtNGRkMi04NTM4LWQwZmQ5MjRjN2FmOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCCXxwn0H/B9rQI9lynvpFy+uJ3Cewxoz6VjHFpO4elCqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggA8TyHB0GaJ+UyvTrm6VqaMZ2ZS+fgX35/mNftB1TUwqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggKR66EqH6twNO2oq8ZyGP8dboqXUKlZVRoe+ACWA45Ad0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBu2KP/SGNQHOJJCBCHJvpb5di35js/zrsA0/eCHpah3lfpzIiF8+OEgeCSvL5s5TgQzoY7CfdUVAFWiIbyw58k=</c2pa:manifest></metadata></svg>

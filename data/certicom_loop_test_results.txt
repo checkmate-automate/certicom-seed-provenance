@@ -1,0 +1,37 @@
+A sect113r1 trace 1 windows 3200160 matches []
+A sect113r2 trace 1 windows 3200160 matches []
+A sect131r1 trace 1 windows 3200160 matches []
+A sect131r2 trace 1 windows 3200160 matches []
+A sect163r1 trace 1 windows 3200160 matches []
+FIXED A sect163r2 1
+A sect193r1 trace 1 windows 3200160 matches []
+A sect193r2 trace 1 windows 3200160 matches []
+FIXED A sect233r1 1
+FIXED A sect283r1 1
+FIXED A sect409r1 1
+FIXED A sect571r1 1
+A TOTAL 7 22401120
+OFFSETS [0, 8, 20, 24, 32, 36, 40, 44, 48, 84]
+LOOP 0 0 published unresolved
+LOOP 0 8 intermediate reject_3
+LOOP 0 20 intermediate reject_3
+LOOP 0 24 intermediate reject_3
+LOOP 0 32 intermediate reject_5
+LOOP 0 36 intermediate unresolved
+LOOP 0 40 intermediate unresolved
+LOOP 0 44 intermediate reject_5
+LOOP 0 48 intermediate unresolved
+LOOP 0 84 intermediate unresolved
+LOOP 1 0 intermediate reject_3
+LOOP 1 8 intermediate unresolved
+LOOP 1 20 intermediate reject_3
+LOOP 1 24 intermediate reject_5
+LOOP 1 32 intermediate unresolved
+LOOP 1 36 intermediate unresolved
+LOOP 1 40 intermediate unresolved
+LOOP 1 44 published unresolved
+LOOP 1 48 after unresolved
+LOOP 1 84 after reject_5
+SUMMARY published 2 {'reject_3': 0, 'reject_5': 0, 'unresolved': 2}
+SUMMARY intermediate 16 {'reject_3': 5, 'reject_5': 3, 'unresolved': 8}
+SUMMARY after 2 {'reject_3': 0, 'reject_5': 1, 'unresolved': 1}

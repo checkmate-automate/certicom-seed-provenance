@@ -1,0 +1,4 @@
+curve names 82 parsed 82 failed [] constants 639 distinct typed constants 423
+core exact [] core partial >=48 bits []
+flank vs nonseed >=60 bits [] max 20 top [(5, 'wap-wsg-idm-ecid-wtls7', 'sect193r2', 'A', '02709'), (5, 'sect193r1', 'brainpoolP192t1', 'B', 'faec7'), (5, 'secp128r2', 'sect571k1', 'gx', '0012d'), (5, 'secp128r2', 'brainpoolP384t1', 'gy', '3b88f'), (5, 'secp128r2', 'brainpoolP384t1', 'B', '63b88'), (5, 'c2tnb239v1', 'wap-wsg-idm-ecid-wtls3', 'gy', 'fb05d'), (5, 'c2tnb239v1', 'sect163k1', 'gy', 'fb05d'), (5, 'c2tnb239v1', 'secp160k1', 'Order', 'b9aca'), (4, 'wap-wsg-idm-ecid-wtls7', 'wap-wsg-idm-ecid-wtls6', 'gy', '23e0'), (4, 'wap-wsg-idm-ecid-wtls7', 'secp521r1', 'Order', '709a')]
+seed pairs [('sect113r2', 'c2pnb163v1', 5, 'c0fb15760860def1eef', 76), ('sect131r1', 'sect131r2', 1, '985bd3adbada21b43a97e', 84), ('sect193r2', 'sect163r1', 9, 'b7b137c8a16fd0da2', 68)]

@@ -1,0 +1,47 @@
+b,delta,first_small_factor,kind,marker_offset,method,order,prime_subgroup,residues,search_candidates,seed,trace
+0x217c05610884b63b9c6c7291678f9d341,0,,published,0,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707787865511370731121306,True,3:2;5:3;7:2;11:9;13:6;17:1;19:9;23:4;29:13;31:29,520294613,4d696e676875615175985bd3adbada21b43a97e2,-80868651916585429657
+0x59d028824a391e54faa07ece67331f9d2,0,3,counterfactual,4,Exact rational torsion sieve,,False,,,94d696e67687561517585bd3adbada21b43a97e2,
+0x1f666e7379245d793a277302ac39a9e60,0,3,counterfactual,8,Exact rational torsion sieve,,False,,,984d696e6768756151755bd3adbada21b43a97e2,
+0x3f9a58c6ab1255f07a0b34a6a47bd99ce,0,3,counterfactual,12,Exact rational torsion sieve,,False,,,9854d696e676875615175bd3adbada21b43a97e2,
+0x6c9d8a627af474fe6c5e15cb75334fc5d,0,6737,counterfactual,16,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707780394345896897460894,False,3:2;5:0;7:4;11:9;13:1;17:7;19:16;23:17;29:11;31:22,520294613,985b4d696e676875615175d3adbada21b43a97e2,-73397486442751769245
+0x5ca938a118e4bba0ba661ee0db50ee7f4,0,3,counterfactual,20,Exact rational torsion sieve,,False,,,985bd4d696e6768756151753adbada21b43a97e2,
+0x2c21d40a36f4109c48a39f0bb9e58e048,0,3,counterfactual,24,Exact rational torsion sieve,,False,,,985bd34d696e676875615175adbada21b43a97e2,
+0x1fdc577e8432bf554297d09f0af13ff14,0,11,counterfactual,28,Exact rational torsion sieve,,False,,,985bd3a4d696e676875615175dbada21b43a97e2,
+0x40beaf94088de9a119b24227c9a4cd3e2,0,5,counterfactual,32,Exact rational torsion sieve,,False,,,985bd3ad4d696e676875615175bada21b43a97e2,
+0x33a7f803f80da17ae9c7f976e446653b7,0,797,counterfactual,36,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707752950909455140513254,False,3:2;5:0;7:4;11:4;13:3;17:12;19:13;23:11;29:13;31:20,520294613,985bd3adb4d696e676875615175ada21b43a97e2,-45954050000994821605
+0x5f3fad90d01916a960a794c4a165e0cd1,0,367,counterfactual,40,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707669618382712820161798,False,3:1;5:1;7:6;11:8;13:2;17:6;19:10;23:19;29:15;31:17,520294613,985bd3adba4d696e676875615175da21b43a97e2,37378476741325529851
+0x1325b66b26d32d0ff8b33d9ffd83d9e8a,0,5,counterfactual,44,Exact rational torsion sieve,,False,,,985bd3adbad4d696e676875615175a21b43a97e2,
+0x65ae7ce3fb415a00ac35f7967beff4ad8,0,13,counterfactual,48,Exact rational torsion sieve,,False,,,985bd3adbada4d696e67687561517521b43a97e2,
+0x1942f252645a4c7cfb7a8da6389f7cb47,0,11,counterfactual,52,Exact rational torsion sieve,,False,,,985bd3adbada24d696e6768756151751b43a97e2,
+0x4c062dd6a54f500c87adae713bf4a41ad,0,3,counterfactual,56,Exact rational torsion sieve,,False,,,985bd3adbada214d696e676875615175b43a97e2,
+0x61b908ac7a8f5f5d73f71683651b2dcd5,0,3,counterfactual,60,Exact rational torsion sieve,,False,,,985bd3adbada21b4d696e67687561517543a97e2,
+0x251eeaeee1a34b842870523ac6ca2b3cc,0,3,counterfactual,64,Exact rational torsion sieve,,False,,,985bd3adbada21b44d696e6768756151753a97e2,
+0x5787724a2516c9ea8705ebc4a19e0103d,0,227,counterfactual,68,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707659581446577544451442,False,3:2;5:2;7:2;11:0;13:9;17:3;19:6;23:18;29:23;31:6,520294613,985bd3adbada21b434d696e676875615175a97e2,47415412876601240207
+0x13919f27f457d21b8831f061418fd3a55,0,3,counterfactual,72,Exact rational torsion sieve,,False,,,985bd3adbada21b43a4d696e67687561517597e2,
+0x3e767369fefa7e28a482ce2ebe9b5fa91,0,13,counterfactual,76,Exact rational torsion sieve,,False,,,985bd3adbada21b43a94d696e6768756151757e2,
+0xc9d0bbfad86b07e0e84b79c49db2a8c4,0,5,counterfactual,80,Exact rational torsion sieve,,False,,,985bd3adbada21b43a974d696e676875615175e2,
+0x1fbc1fab20a197f5d5ffb6ffb6e15a1d0,0,13,counterfactual,84,Exact rational torsion sieve,,False,,,985bd3adbada21b43a97e4d696e6768756151752,
+0x44aa891fe42676bd234a54ee61af9d303,0,19,counterfactual,88,Exact rational torsion sieve,,False,,,985bd3adbada21b43a97e24d696e676875615175,
+0x3f07ccc8bcd687fb05badf0c1630c2d1c,1,3,counterfactual,0,Exact rational torsion sieve,,False,,,4d696e676875615175985bd3adbada21b43a97e3,
+0x625d29edd41bb4734705cebaa74452af6,1,3,counterfactual,4,Exact rational torsion sieve,,False,,,94d696e67687561517585bd3adbada21b43a97e3,
+0x69c093cef75799d1aeb6b2d0db0c83c44,1,283,counterfactual,8,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707771664399679866203754,False,3:2;5:0;7:3;11:8;13:1;17:2;19:18;23:19;29:26;31:6,520294613,984d696e6768756151755bd3adbada21b43a97e3,-64667540225720512105
+0x2e34dd3a8068cdf23e1707b5fc3e8b2e5,1,5,counterfactual,12,Exact rational torsion sieve,,False,,,9854d696e676875615175bd3adbada21b43a97e3,
+0x2a7486745e7360fa665eac66047ebb8b4,1,7,counterfactual,16,Exact rational torsion sieve,,False,,,985b4d696e676875615175d3adbada21b43a97e3,
+0x93cfee0f499e5c6481286971580809c3,1,3,counterfactual,20,Exact rational torsion sieve,,False,,,985bd4d696e6768756151753adbada21b43a97e3,
+0x1b2ad63dccd58452784cf189327f9f05a,1,5,counterfactual,24,Exact rational torsion sieve,,False,,,985bd34d696e676875615175adbada21b43a97e3,
+0x47c7e1928da1f9222ebad87b43d82f0e1,1,5,counterfactual,28,Exact rational torsion sieve,,False,,,985bd3a4d696e676875615175dbada21b43a97e3,
+0x3ae2315623b7a5376039d727a2188fa3a,1,7,counterfactual,32,Exact rational torsion sieve,,False,,,985bd3ad4d696e676875615175bada21b43a97e3,
+0x7f663c807661dc6351d2ef4f0fcb1c251,1,227,counterfactual,36,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707682914213743976432602,False,3:1;5:2;7:2;11:10;13:3;17:3;19:18;23:4;29:7;31:24,520294613,985bd3adb4d696e676875615175ada21b43a97e3,24082645710169259047
+0x6c5f01c70ef9caa0321bcbfd75e52e13,1,41,counterfactual,40,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707691700577378398528378,False,3:1;5:1;7:4;11:0;13:1;17:6;19:1;23:10;29:8;31:16,520294613,985bd3adba4d696e676875615175da21b43a97e3,15296282075747163271
+0x4b8266a46c55657ac734ce38f018f2192,1,,published,44,Schoof residues + exhaustive Hasse-range BSGS,2722258935367507707759070086825625735966,True,3:2;5:3;7:0;11:6;13:10;17:4;19:1;23:19;29:2;31:28,520294613,985bd3adbad4d696e676875615175a21b43a97e3,-52073227371480044317
+0x266c9c21300f0dd959391078ecfe33bd2,1,7,counterfactual,48,Exact rational torsion sieve,,False,,,985bd3adbada4d696e67687561517521b43a97e3,
+0x57f5703936db5f3f698a685f84a03cf55,1,17,counterfactual,52,Exact rational torsion sieve,,False,,,985bd3adbada24d696e6768756151751b43a97e3,
+0x5c47e4e5eb01b93349807e5cefeed1383,1,17,counterfactual,56,Exact rational torsion sieve,,False,,,985bd3adbada214d696e676875615175b43a97e3,
+0x1687c1566cde0ff3b7da667f261a34389,1,23,counterfactual,60,Exact rational torsion sieve,,False,,,985bd3adbada21b4d696e67687561517543a97e3,
+0x1c54e419e5933bf789f06361dcee505cf,1,3,counterfactual,64,Exact rational torsion sieve,,False,,,985bd3adbada21b44d696e6768756151753a97e3,
+0x238fdb1f2b8d665de661029c0353970e5,1,3,counterfactual,68,Exact rational torsion sieve,,False,,,985bd3adbada21b434d696e676875615175a97e3,
+0x679571ea4e7be1c6bf32fdedc093bf656,1,3,counterfactual,72,Exact rational torsion sieve,,False,,,985bd3adbada21b43a4d696e67687561517597e3,
+0xff07928028d5569794543cc263c334c,1,5,counterfactual,76,Exact rational torsion sieve,,False,,,985bd3adbada21b43a94d696e6768756151757e3,
+0x4c3d4b25302e6464b2aa6a59d2e4b648a,1,3,counterfactual,80,Exact rational torsion sieve,,False,,,985bd3adbada21b43a974d696e676875615175e3,
+0x71eaa1b45598f34c86ed55b0bd5a0ba57,1,5,counterfactual,84,Exact rational torsion sieve,,False,,,985bd3adbada21b43a97e4d696e6768756151753,
+0x2641f11034a023173c9d5f18aa445e6aa,1,3,counterfactual,88,Exact rational torsion sieve,,False,,,985bd3adbada21b43a97e34d696e676875615175,

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1167" viewBox="0 0 1500 1167" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#1c2d41}.title{font-size:33px;font-weight:700}.sub{font-size:18px;fill:#506177}.label{font-size:15px;font-weight:700}.role{font-size:17px;font-weight:600}.hex{font:11px monospace;fill:#42556c}.edge{font-size:15px;font-weight:700;fill:#126f69}.small{font-size:14px;fill:#51657a}</style>
+<text x="28" y="47" class="title" text-anchor="start">Certicom seed provenance | exact evidence</text>
+<text x="30" y="78" class="sub" text-anchor="start">9 connected groups · 21 published seed roles · 15 distinct seed values within groups</text>
+<text x="30" y="105" class="sub" text-anchor="start">A box is one 160-bit seed. Multiple roles in a box mean exact reuse. Lines encode numerical proximity, not chronology.</text>
+<rect x="30" y="132" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="157" class="label" text-anchor="start">Group 01</text>
+<rect x="45" y="174" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="57" y="196" class="role" text-anchor="start">ECC2-353:P</text>
+<text x="57" y="243" class="hex" text-anchor="start">1dd8f2c784d696e676875615175a36ef3f721942</text>
+<rect x="45" y="315" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="57" y="337" class="role" text-anchor="start">ECC2-109:P</text>
+<text x="57" y="384" class="hex" text-anchor="start">1dd8f2c784d696e676875615175a36ef3f72194e</text>
+<line x1="265.0" y1="253" x2="265.0" y2="315" stroke="#244b80" stroke-width="2"/>
+<rect x="165.0" y="263" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="265.0" y="279" class="edge" text-anchor="middle">Δ = 12</text>
+<rect x="520" y="132" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="157" class="label" text-anchor="start">Group 02</text>
+<rect x="535" y="174" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="547" y="196" class="role" text-anchor="start">ECC2-353:E</text>
+<text x="547" y="216" class="role" text-anchor="start">c2tnb359v1:E</text>
+<text x="547" y="243" class="hex" text-anchor="start">2b354920b724d696e67687561517585ba1332dc6</text>
+<rect x="535" y="315" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="547" y="337" class="role" text-anchor="start">ECC2-97:E</text>
+<text x="547" y="384" class="hex" text-anchor="start">2b354920b724d696e67687561517585ba1332dc8</text>
+<line x1="755.0" y1="253" x2="755.0" y2="315" stroke="#244b80" stroke-width="2"/>
+<rect x="655.0" y="263" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="755.0" y="279" class="edge" text-anchor="middle">Δ = 2</text>
+<rect x="630.0" y="285" width="250" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="755.0" y="301" class="edge" text-anchor="middle">97-bit hash match</text>
+<text x="536" y="416" class="small" text-anchor="start">Within shared seed: 359-bit hash match</text>
+<rect x="1010" y="132" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="157" class="label" text-anchor="start">Group 03</text>
+<rect x="1025" y="174" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="1037" y="196" class="role" text-anchor="start">ECC2-238:Q</text>
+<text x="1037" y="243" class="hex" text-anchor="start">315ada964d696e67687561517535fa24cbf48396</text>
+<rect x="1025" y="315" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="1037" y="337" class="role" text-anchor="start">ECC2-97:Q</text>
+<text x="1037" y="384" class="hex" text-anchor="start">315ada964d696e67687561517535fa24cbf48397</text>
+<line x1="1245.0" y1="253" x2="1245.0" y2="315" stroke="#244b80" stroke-width="2"/>
+<rect x="1145.0" y="263" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="1245.0" y="279" class="edge" text-anchor="middle">Δ = 1</text>
+<rect x="1120.0" y="285" width="250" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="1245.0" y="301" class="edge" text-anchor="middle">97-bit hash match</text>
+<rect x="30" y="447" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="472" class="label" text-anchor="start">Group 04</text>
+<rect x="45" y="489" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="57" y="511" class="role" text-anchor="start">ECC2K-95:Q</text>
+<text x="57" y="558" class="hex" text-anchor="start">4d696e67687561517503727226fee987e96a11fc</text>
+<rect x="45" y="630" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="57" y="652" class="role" text-anchor="start">ECC2-109:E</text>
+<text x="57" y="672" class="role" text-anchor="start">ECC2K-163:P</text>
+<text x="57" y="699" class="hex" text-anchor="start">4d696e67687561517503727226fee987e96a11fd</text>
+<line x1="265.0" y1="568" x2="265.0" y2="630" stroke="#244b80" stroke-width="2"/>
+<rect x="165.0" y="578" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="265.0" y="594" class="edge" text-anchor="middle">Δ = 1</text>
+<text x="46" y="731" class="small" text-anchor="start">Within shared seed: 109-bit hash match</text>
+<rect x="520" y="447" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="472" class="label" text-anchor="start">Group 05</text>
+<rect x="535" y="489" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="547" y="511" class="role" text-anchor="start">ECC2-79:P</text>
+<text x="547" y="558" class="hex" text-anchor="start">50cbf1d95ca94d696e676875615175f16a36a3b1</text>
+<rect x="535" y="630" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="547" y="652" class="role" text-anchor="start">ECC2K-95:P</text>
+<text x="547" y="672" class="role" text-anchor="start">c2pnb163v3:E</text>
+<text x="547" y="699" class="hex" text-anchor="start">50cbf1d95ca94d696e676875615175f16a36a3b8</text>
+<line x1="755.0" y1="568" x2="755.0" y2="630" stroke="#244b80" stroke-width="2"/>
+<rect x="655.0" y="578" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="755.0" y="594" class="edge" text-anchor="middle">Δ = 7</text>
+<text x="536" y="731" class="small" text-anchor="start">Within shared seed: 97-bit hash match</text>
+<rect x="1010" y="447" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="472" class="label" text-anchor="start">Group 06</text>
+<rect x="1025" y="489" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="1037" y="511" class="role" text-anchor="start">ECC2-353:Q</text>
+<text x="1037" y="558" class="hex" text-anchor="start">a57c94df4d696e676875615175e8b4864bc74ff8</text>
+<rect x="1025" y="630" width="440" height="79" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="1037" y="652" class="role" text-anchor="start">ECC2-109:Q</text>
+<text x="1037" y="699" class="hex" text-anchor="start">a57c94df4d696e676875615175e8b4864bc74ffb</text>
+<line x1="1245.0" y1="568" x2="1245.0" y2="630" stroke="#244b80" stroke-width="2"/>
+<rect x="1145.0" y="578" width="200" height="22" rx="0" fill="#fff" stroke="#fff"/>
+<text x="1245.0" y="594" class="edge" text-anchor="middle">Δ = 3</text>
+<rect x="30" y="762" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="45" y="787" class="label" text-anchor="start">Group 07</text>
+<rect x="45" y="847" width="440" height="100" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="57" y="869" class="role" text-anchor="start">ECC2-191:E</text>
+<text x="57" y="889" class="role" text-anchor="start">c2tnb191v1:E</text>
+<text x="57" y="937" class="hex" text-anchor="start">4e13ca542744d696e67687561517552f279a8c84</text>
+<text x="45" y="978" class="edge" text-anchor="start">Exact seed reuse · 191-bit hash match</text>
+<text x="45" y="1002" class="small" text-anchor="start">The direction of historical reuse is unknown.</text>
+<rect x="520" y="762" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="535" y="787" class="label" text-anchor="start">Group 08</text>
+<rect x="535" y="847" width="440" height="100" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="547" y="869" class="role" text-anchor="start">ECC2-163:E</text>
+<text x="547" y="889" class="role" text-anchor="start">c2pnb163v1:E</text>
+<text x="547" y="937" class="hex" text-anchor="start">d2c0fb15760860def1eef4d696e6768756151754</text>
+<text x="535" y="978" class="edge" text-anchor="start">Exact seed reuse · 163-bit hash match</text>
+<text x="535" y="1002" class="small" text-anchor="start">The direction of historical reuse is unknown.</text>
+<rect x="1010" y="762" width="470" height="301" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="1025" y="787" class="label" text-anchor="start">Group 09</text>
+<rect x="1025" y="847" width="440" height="100" rx="10" fill="#edf4fa" stroke="#9bb1c7"/>
+<text x="1037" y="869" class="role" text-anchor="start">ECC2-238:E</text>
+<text x="1037" y="889" class="role" text-anchor="start">c2tnb239v1:E</text>
+<text x="1037" y="937" class="hex" text-anchor="start">d34b9a4d696e676875615175ca71b920bfefb05d</text>
+<text x="1025" y="978" class="edge" text-anchor="start">Exact seed reuse · 239-bit hash match</text>
+<text x="1025" y="1002" class="small" text-anchor="start">The direction of historical reuse is unknown.</text>
+<text x="30" y="1120" class="sub" text-anchor="start">Roles: E = curve seed; P and Q = point seeds. SHA-1 edges are verified against published parameters; not evidence of weak keys.</text>
+<text x="30" y="1147" class="small" text-anchor="start">Source: SEC 2 / X9.62 / WTLS via OpenSSL and standard supplements; Certicom ECC Challenge Curves List. Full witnesses in CSV files.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyYzRiNThkMi00OTg3LTQxOTAtODI4Mi1kZjE3OTRjYTIxMzMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaD+IGnnQ/ZhN04jklhX1fx4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZjZmZjc3OC1jZjc0LTQ3ODMtYjBmMy0yM2FiMDlmZjEwM2NscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoV/FIrlTj2wAwWz2zy+VNqgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpJtURKT1GtV0QcaA30JTmKEUBxzSMSq80jvb8m8PsjukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHdlw12kGZKQ9WDq+lunos0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEE8h2d8BVPGF1QatPQjTc04Y44Nq1XoyFfXl75P/+H0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSaQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJjNGI1OGQyLTQ5ODctNDE5MC04MjgyLWRmMTc5NGNhMjEzMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZkOThjMDcyLWU1ZTQtNGE3Yi1iZTM3LWJlNjkzMjEzZjU3ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCkm1REpPUa1XRBxoDfQlOYoRQHHNIxKrzSO9vybw+yO6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrZOXaFibBxxqn7d+/uLZwUt+ZyXl0UlQlyYDoqwPfHeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNqTtrXhxqKIlKt57yfOHwfYRKopdgcnFxplfO+pRJFF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJcGyKQqeMd9ezNcAAQZ5os8jY+n5eK4OLBs6BISSwSNYvzqBPvDEE5K9q+uJzhbG1VmWpjHxncPtAqvmmOQcog=</c2pa:manifest></metadata></svg>

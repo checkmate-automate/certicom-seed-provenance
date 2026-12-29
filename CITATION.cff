@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Recycled seeds: provenance of Certicom's elliptic-curve parameters (reproduction package)"
+authors:
+  - family-names: Monks
+    given-names: Ashok
+repository-code: "https://github.com/checkmate-automate/certicom-seed-provenance"
+version: "1.0.0"
+date-released: 2026-12-29
+license: MIT
+message: "If you use this work, cite it as below and credit the prior work listed in README.md and evidence/REGISTER.md."

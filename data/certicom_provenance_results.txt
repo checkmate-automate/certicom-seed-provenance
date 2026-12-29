@@ -1,0 +1,36 @@
+HALF POINTS
+secp160k1 48ce563f89a0ed9414f5aa28ad0d96d6795f9c62 159 y parity 0 valid low nibbles [0, 1, 2, 3, 6, 12, 13, 15] starts giving first lift [2]
+secp192k1 554123b78ce563f89a0ed9414f5aa28ad0d96d6795f9c66 187 y parity 0 valid low nibbles [0, 1, 6, 7, 9, 10, 11, 14] starts giving first lift [2, 3, 4, 5, 6]
+secp224k1 3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63 166 y parity 0 valid low nibbles [2, 3, 5, 8, 10, 12, 13, 15] starts giving first lift [3]
+secp256k1 3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63 166 y parity 0 valid low nibbles [1, 3, 4, 8, 10, 11, 12, 15] starts giving first lift [2, 3]
+LCG top-byte tests 1578 hits []
+LCG word tests 6200 hits []
+CERTICOM distinct 23
+wap-wsg-idm-ecid-wtls6 offset 40 left 00f50b028e right 290472783fb1 joined 00f50b028e290472783fb1
+secp112r2 offset 40 left 002757a111 right 5316c05e0bd4 joined 002757a1115316c05e0bd4
+secp128r1 offset 24 left 000e0d right 0cc03a4473d03679 joined 000e0d0cc03a4473d03679
+secp128r2 offset 8 left 00 right 12d8f03431fce63b88f4 joined 0012d8f03431fce63b88f4
+secp160r1 offset 44 left 1053cde42c1 right 33bf3f83345 joined 1053cde42c133bf3f83345
+wap-wsg-idm-ecid-wtls7 offset 84 left b99b99b099b323e02709a right 1 joined b99b99b099b323e02709a1
+wap-wsg-idm-ecid-wtls4 offset 36 left 10e723ab1 right 6febf8fcb49a9 joined 10e723ab16febf8fcb49a9
+sect113r2 offset 84 left 10c0fb15760860def1eef right d joined 10c0fb15760860def1eefd
+sect131r1 offset 0 left  right 985bd3adbada21b43a97e2 joined 985bd3adbada21b43a97e2
+sect131r2 offset 44 left 985bd3adbad right a21b43a97e3 joined 985bd3adbada21b43a97e3
+sect193r1 offset 32 left 103faec7 right 777fc5b191ef30 joined 103faec7777fc5b191ef30
+sect193r2 offset 20 left 10b7b right 137c8a16fd0da2211 joined 10b7b137c8a16fd0da2211
+wap-wsg-idm-ecid-wtls5 offset 84 left d2c0fb15760860def1eef right 4 joined d2c0fb15760860def1eef4
+c2pnb163v2 offset 44 left 53814c050d4 right 80ca4e29ffd joined 53814c050d480ca4e29ffd
+c2pnb163v3 offset 48 left 50cbf1d95ca9 right f16a36a3b8 joined 50cbf1d95ca9f16a36a3b8
+c2tnb191v1 offset 44 left 4e13ca54274 right 52f279a8c84 joined 4e13ca5427452f279a8c84
+c2tnb191v2 offset 44 left 0871ef2fef2 right 8bee0d95c15 joined 0871ef2fef28bee0d95c15
+c2tnb191v3 offset 44 left e053512dc68 right 067ae786d1f joined e053512dc68067ae786d1f
+c2tnb239v1 offset 24 left d34b9a right ca71b920bfefb05d joined d34b9aca71b920bfefb05d
+c2tnb239v2 offset 44 left 2aa6982fdfa right d266727277d joined 2aa6982fdfad266727277d
+c2tnb239v3 offset 24 left 9e076f right e11e9fdd77f92041 joined 9e076fe11e9fdd77f92041
+c2tnb359v1 offset 44 left 2b354920b72 right 85ba1332dc6 joined 2b354920b7285ba1332dc6
+sect163r1 offset 48 left 24b7b137c8a1 right 6fd0da2e5c joined 24b7b137c8a16fd0da2e5c
+PAIRWISE
+sect113r2 wap-wsg-idm-ecid-wtls5 flank hamming 5 flank delta 234531609005238059892998135 full hamming 5
+sect131r1 sect131r2 flank hamming 1 flank delta 1 full hamming 65
+sect193r2 sect163r1 flank hamming 9 flank delta 24178516392292583494126667 full hamming 63
+flank LCG tests 50 hits []

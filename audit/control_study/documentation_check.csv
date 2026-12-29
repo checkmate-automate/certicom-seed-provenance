@@ -1,0 +1,9 @@
+curve,role,actual_point_seed_chain,literal_seedE_chain
+ECCp-163,P,True,False
+ECCp-163,Q,True,False
+ECCp-191,P,True,False
+ECCp-191,Q,True,False
+ECCp-239,P,True,False
+ECCp-239,Q,True,False
+ECCp-359,P,True,False
+ECCp-359,Q,True,False

@@ -1,0 +1,59 @@
+standard names 65 unique domains 61 challenge curves 24
+seeds 108 distinct 102 marker 93 distinct marker 87 targets 255 pairs 5778 near 15 flank 16 edit 10 hash checks 2834395 hits 13 used hits 11 shared blocks 14 components [3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+own Counter({'direct': 102, 'not_reproduced': 5, 'reverse_bits': 1})
+own failures ['sect163r2:E', 'sect233r1:E', 'sect283r1:E', 'sect409r1:E', 'sect571r1:E']
+NEAR c2pnb163v1:E ECC2-163:E 0
+NEAR ECC2-79:P c2pnb163v3:E 7
+NEAR c2pnb163v3:E ECC2K-95:P 0
+NEAR c2tnb191v1:E ECC2-191:E 0
+NEAR c2tnb239v1:E ECC2-238:E 0
+NEAR c2tnb359v1:E ECC2-97:E 2
+NEAR c2tnb359v1:E ECC2-353:E 0
+NEAR ECC2-79:P ECC2K-95:P 7
+NEAR ECC2-353:E ECC2-97:E 2
+NEAR ECC2-238:Q ECC2-97:Q 1
+NEAR ECC2K-95:Q ECC2-109:E 1
+NEAR ECC2K-95:Q ECC2K-163:P 1
+NEAR ECC2-109:E ECC2K-163:P 0
+NEAR ECC2-353:P ECC2-109:P 12
+NEAR ECC2-353:Q ECC2-109:Q 3
+HASH c2pnb163v1:E ECC2-163:b 157 163 exact 1
+HASH c2pnb163v3:E ECC2K-95:Ux 63 97 exact 0
+HASH c2tnb191v1:E ECC2-191:b 129 191 exact 1
+HASH c2tnb239v1:E ECC2-238:b 81 239 exact 1
+HASH c2tnb359v1:E ECC2-97:b 383 97 exact 1
+HASH c2tnb359v1:E ECC2-353:b 121 359 exact 1
+HASH ECC2-163:E c2pnb163v1:b 157 163 exact 1
+HASH ECC2K-163:P ECC2-109:b 51 109 exact 0
+HASH ECC2-191:E c2tnb191v1:b 129 191 exact 1
+HASH ECC2-238:E c2tnb239v1:b 81 239 exact 1
+HASH ECC2-238:Q ECC2-97:Vx 223 97 exact 1
+HASH ECC2-353:E c2tnb359v1:b 121 359 exact 1
+HASH ECC2-353:E ECC2-97:b 383 97 exact 1
+EDIT sect113r2:E c2pnb163v1:E 76
+EDIT sect113r2:E ECC2-163:E 76
+EDIT sect193r2:E sect163r1:E 68
+EDIT c2pnb163v2:E ECCp-359:Q 80
+EDIT ECC2K-108:Q ECC2-109:Q 60
+EDIT ECC2K-108:Q ECC2-353:Q 60
+EDIT ECCp-109:P ECCp-79:E 80
+EDIT ECCp-191:P ECCp-79:Q 84
+EDIT ECCp-131:P ECCp-239:P 84
+EDIT ECCp-131:Q ECCp-239:Q 80
+component lists
+['ECC2-109:E', 'ECC2K-163:P', 'ECC2K-95:Q']
+['ECC2-109:Q', 'ECC2-353:Q', 'ECC2K-108:Q']
+['ECC2-163:E', 'c2pnb163v1:E', 'sect113r2:E']
+['ECC2-353:E', 'ECC2-97:E', 'c2tnb359v1:E']
+['ECC2-79:P', 'ECC2K-95:P', 'c2pnb163v3:E']
+['ECC2-109:P', 'ECC2-353:P']
+['ECC2-191:E', 'c2tnb191v1:E']
+['ECC2-238:E', 'c2tnb239v1:E']
+['ECC2-238:Q', 'ECC2-97:Q']
+['ECCp-109:P', 'ECCp-79:E']
+['ECCp-131:P', 'ECCp-239:P']
+['ECCp-131:Q', 'ECCp-239:Q']
+['ECCp-191:P', 'ECCp-79:Q']
+['ECCp-359:Q', 'c2pnb163v2:E']
+['sect131r1:E', 'sect131r2:E']
+['sect163r1:E', 'sect193r2:E']

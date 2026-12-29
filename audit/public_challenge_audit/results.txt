@@ -1,0 +1,13 @@
+ECCp-131 group and both points verified
+seed/parameter candidates 1360 +/- tested; matches 0
+bounded positive control passed; d in [0,2^32) none; -d in [0,2^32) none
+ECCp-239 group and both points verified
+seed/parameter candidates 1360 +/- tested; matches 0
+bounded positive control passed; d in [0,2^32) none; -d in [0,2^32) none
+ECC2-131 group and both points verified
+seed/parameter candidates 1360 +/- tested; matches 0
+bounded positive control passed; d in [0,2^32) none; -d in [0,2^32) none
+ECC2K-130 group and both points verified
+seed/parameter candidates 1360 +/- tested; matches 0
+bounded positive control passed; d in [0,2^32) none; -d in [0,2^32) none
+Frobenius orbit +/- 262 checks, hits 0

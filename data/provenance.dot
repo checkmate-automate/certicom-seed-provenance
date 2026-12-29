@@ -1,0 +1,100 @@
+graph provenance {
+graph [bgcolor="white", pad="0.3", nodesep="0.28", ranksep="0.55", fontname="DejaVu Sans", fontsize=16, label="Certicom parameter provenance | non-isolated components\nBlue: full seed equality / integer proximity   Teal: exact SHA-1 evidence   Amber: stripped-flank similarity\nUndirected links do not establish chronological ancestry", labelloc=t];
+node [shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#acb8c8", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.08"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#666666"];
+subgraph cluster_0 { label="Component 1 (3 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-109:E" [label="ECC2-109:E", fillcolor="#f4f7fb" ];
+"ECC2K-163:P" [label="ECC2K-163:P", fillcolor="#e9f6f2" ];
+"ECC2K-95:Q" [label="ECC2K-95:Q", fillcolor="#e9f6f2" ];
+"ECC2-109:E" -- "ECC2K-163:P" [label="\u0394=0 / 109-bit exact (outside used bits)", color="#244b80", fontcolor="#244b80"];
+"ECC2-109:E" -- "ECC2K-95:Q" [label="\u0394=1", color="#244b80", fontcolor="#244b80"];
+"ECC2K-163:P" -- "ECC2K-95:Q" [label="\u0394=1", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_1 { label="Component 2 (3 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-109:Q" [label="ECC2-109:Q", fillcolor="#e9f6f2" ];
+"ECC2-353:Q" [label="ECC2-353:Q", fillcolor="#e9f6f2" ];
+"ECC2K-108:Q" [label="ECC2K-108:Q", fillcolor="#e9f6f2" ];
+"ECC2-109:Q" -- "ECC2-353:Q" [label="\u0394=3", color="#244b80", fontcolor="#244b80"];
+"ECC2-109:Q" -- "ECC2K-108:Q" [label="60 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+"ECC2-353:Q" -- "ECC2K-108:Q" [label="60 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_2 { label="Component 3 (3 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-163:E" [label="ECC2-163:E", fillcolor="#f4f7fb" ];
+"c2pnb163v1:E" [label="c2pnb163v1:E", fillcolor="#f4f7fb" ];
+"sect113r2:E" [label="sect113r2:E", fillcolor="#f4f7fb" ];
+"ECC2-163:E" -- "c2pnb163v1:E" [label="\u0394=0 / 163-bit exact / 160 shared hash bits", color="#244b80", fontcolor="#244b80"];
+"ECC2-163:E" -- "sect113r2:E" [label="76 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+"c2pnb163v1:E" -- "sect113r2:E" [label="76 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_3 { label="Component 4 (3 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-353:E" [label="ECC2-353:E", fillcolor="#f4f7fb" ];
+"ECC2-97:E" [label="ECC2-97:E", fillcolor="#f4f7fb" ];
+"c2tnb359v1:E" [label="c2tnb359v1:E", fillcolor="#f4f7fb" ];
+"ECC2-353:E" -- "ECC2-97:E" [label="\u0394=2 / 97-bit exact / 97 shared hash bits", color="#244b80", fontcolor="#244b80"];
+"ECC2-353:E" -- "c2tnb359v1:E" [label="\u0394=0 / 359-bit exact / 160 shared hash bits", color="#244b80", fontcolor="#244b80"];
+"ECC2-97:E" -- "c2tnb359v1:E" [label="\u0394=2 / 97-bit exact / 97 shared hash bits", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_4 { label="Component 5 (3 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-79:P" [label="ECC2-79:P", fillcolor="#e9f6f2" ];
+"ECC2K-95:P" [label="ECC2K-95:P", fillcolor="#e9f6f2" ];
+"c2pnb163v3:E" [label="c2pnb163v3:E", fillcolor="#f4f7fb" ];
+"ECC2-79:P" -- "ECC2K-95:P" [label="\u0394=7", color="#244b80", fontcolor="#244b80"];
+"ECC2-79:P" -- "c2pnb163v3:E" [label="\u0394=7", color="#244b80", fontcolor="#244b80"];
+"ECC2K-95:P" -- "c2pnb163v3:E" [label="\u0394=0 / 97-bit exact (outside used bits)", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_5 { label="Component 6 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-109:P" [label="ECC2-109:P", fillcolor="#e9f6f2" ];
+"ECC2-353:P" [label="ECC2-353:P", fillcolor="#e9f6f2" ];
+"ECC2-109:P" -- "ECC2-353:P" [label="\u0394=12", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_6 { label="Component 7 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-191:E" [label="ECC2-191:E", fillcolor="#f4f7fb" ];
+"c2tnb191v1:E" [label="c2tnb191v1:E", fillcolor="#f4f7fb" ];
+"ECC2-191:E" -- "c2tnb191v1:E" [label="\u0394=0 / 191-bit exact / 160 shared hash bits", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_7 { label="Component 8 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-238:E" [label="ECC2-238:E", fillcolor="#f4f7fb" ];
+"c2tnb239v1:E" [label="c2tnb239v1:E", fillcolor="#f4f7fb" ];
+"ECC2-238:E" -- "c2tnb239v1:E" [label="\u0394=0 / 239-bit exact / 79 shared hash bits / 160 shared hash bits", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_8 { label="Component 9 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECC2-238:Q" [label="ECC2-238:Q", fillcolor="#e9f6f2" ];
+"ECC2-97:Q" [label="ECC2-97:Q", fillcolor="#e9f6f2" ];
+"ECC2-238:Q" -- "ECC2-97:Q" [label="\u0394=1 / 97-bit exact / 97 shared hash bits", color="#244b80", fontcolor="#244b80"];
+}
+subgraph cluster_9 { label="Component 10 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECCp-109:P" [label="ECCp-109:P", fillcolor="#e9f6f2" ];
+"ECCp-79:E" [label="ECCp-79:E", fillcolor="#f4f7fb" ];
+"ECCp-109:P" -- "ECCp-79:E" [label="80 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_10 { label="Component 11 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECCp-131:P" [label="ECCp-131:P", fillcolor="#e9f6f2" ];
+"ECCp-239:P" [label="ECCp-239:P", fillcolor="#e9f6f2" ];
+"ECCp-131:P" -- "ECCp-239:P" [label="84 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_11 { label="Component 12 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECCp-131:Q" [label="ECCp-131:Q", fillcolor="#e9f6f2" ];
+"ECCp-239:Q" [label="ECCp-239:Q", fillcolor="#e9f6f2" ];
+"ECCp-131:Q" -- "ECCp-239:Q" [label="80 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_12 { label="Component 13 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECCp-191:P" [label="ECCp-191:P", fillcolor="#e9f6f2" ];
+"ECCp-79:Q" [label="ECCp-79:Q", fillcolor="#e9f6f2" ];
+"ECCp-191:P" -- "ECCp-79:Q" [label="84 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_13 { label="Component 14 (2 roles)"; color="#d4dce5"; style="rounded";
+"ECCp-359:Q" [label="ECCp-359:Q", fillcolor="#e9f6f2" ];
+"c2pnb163v2:E" [label="c2pnb163v2:E", fillcolor="#f4f7fb" ];
+"ECCp-359:Q" -- "c2pnb163v2:E" [label="80 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_14 { label="Component 15 (2 roles)"; color="#d4dce5"; style="rounded";
+"sect131r1:E" [label="sect131r1:E", fillcolor="#f4f7fb" ];
+"sect131r2:E" [label="sect131r2:E", fillcolor="#f4f7fb" ];
+"sect131r1:E" -- "sect131r2:E" [label="flank \u0394=1", color="#aa6400", fontcolor="#aa6400"];
+}
+subgraph cluster_15 { label="Component 16 (2 roles)"; color="#d4dce5"; style="rounded";
+"sect163r1:E" [label="sect163r1:E", fillcolor="#f4f7fb" ];
+"sect193r2:E" [label="sect193r2:E", fillcolor="#f4f7fb" ];
+"sect163r1:E" -- "sect193r2:E" [label="68 shared flank bits", color="#aa6400", fontcolor="#aa6400"];
+}
+}

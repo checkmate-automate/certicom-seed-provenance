@@ -1,0 +1,14 @@
+ECCp-131 subgroup bits 131 prime test True Hasse unique multiple True anomalous False embedding degree >10000
+   P SHA-1 -> published x exact
+   Q SHA-1 -> published x exact
+ECCp-239 subgroup bits 239 prime test True Hasse unique multiple True anomalous False embedding degree >10000
+   P SHA-1 -> published x exact
+   Q SHA-1 -> published x exact
+ECC2-131 subgroup bits 131 prime test True Hasse unique multiple True anomalous False embedding degree >10000
+   P SHA-1 -> pre-cofactor x 0x1db221deb61dc208ada4d88885a787969
+   Q SHA-1 -> pre-cofactor x 0x3b501399f4a5d28860ea3b56c6890c1
+ECC2K-130 subgroup bits 130 prime test True Hasse unique multiple True anomalous False embedding degree >10000
+   P SHA-1 -> pre-cofactor x 0x2b8cb481638a7bb32a5214816621c9b9e
+   Q SHA-1 -> pre-cofactor x 0x704aa2f3b92953c63b8cbb577a6f83f07
+ECCp-131/239 P seed hex 232881dfcf57e4d696e676875615175d990b21a7 f32881dfcf57e4d696e676875615175d990b21a7 raw Hamming 3 flank Hamming 3 first digest Hamming 88 shared input blocks 0
+ECCp-131/239 Q seed hex 2773e8f6e4ae54d696e67687561517552ea42393 e773e8f6e4ae54d696e67687561517552ea42392 raw Hamming 3 flank Hamming 3 first digest Hamming 73 shared input blocks 0

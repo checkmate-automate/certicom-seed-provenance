@@ -1,0 +1,1299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d11" for="edge" attr.name="target_parameter" attr.type="string"/>
+<key id="d10" for="edge" attr.name="label" attr.type="string"/>
+<key id="d9" for="edge" attr.name="kind" attr.type="string"/>
+<key id="d8" for="node" attr.name="marker_offset" attr.type="string"/>
+<key id="d7" for="node" attr.name="flank" attr.type="string"/>
+<key id="d6" for="node" attr.name="marker_offset" attr.type="long"/>
+<key id="d5" for="node" attr.name="aliases" attr.type="string"/>
+<key id="d4" for="node" attr.name="source" attr.type="string"/>
+<key id="d3" for="node" attr.name="kind" attr.type="string"/>
+<key id="d2" for="node" attr.name="bits" attr.type="long"/>
+<key id="d1" for="node" attr.name="seed" attr.type="string"/>
+<key id="d0" for="node" attr.name="id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="secp112r1:E">
+  <data key="d0">secp112r1:E</data>
+  <data key="d1">00f50b028e4d696e676875615175290472783fb1</data>
+  <data key="d2">112</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls6</data>
+  <data key="d6">40</data>
+  <data key="d7">00f50b028e290472783fb1</data>
+</node>
+<node id="secp112r2:E">
+  <data key="d0">secp112r2:E</data>
+  <data key="d1">002757a1114d696e6768756151755316c05e0bd4</data>
+  <data key="d2">112</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">40</data>
+  <data key="d7">002757a1115316c05e0bd4</data>
+</node>
+<node id="secp128r1:E">
+  <data key="d0">secp128r1:E</data>
+  <data key="d1">000e0d4d696e6768756151750cc03a4473d03679</data>
+  <data key="d2">128</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">000e0d0cc03a4473d03679</data>
+</node>
+<node id="secp128r2:E">
+  <data key="d0">secp128r2:E</data>
+  <data key="d1">004d696e67687561517512d8f03431fce63b88f4</data>
+  <data key="d2">128</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">8</data>
+  <data key="d7">0012d8f03431fce63b88f4</data>
+</node>
+<node id="secp160r1:E">
+  <data key="d0">secp160r1:E</data>
+  <data key="d1">1053cde42c14d696e67687561517533bf3f83345</data>
+  <data key="d2">160</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">1053cde42c133bf3f83345</data>
+</node>
+<node id="secp160r2:E">
+  <data key="d0">secp160r2:E</data>
+  <data key="d1">b99b99b099b323e02709a4d696e6768756151751</data>
+  <data key="d2">160</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls7</data>
+  <data key="d6">84</data>
+  <data key="d7">b99b99b099b323e02709a1</data>
+</node>
+<node id="secp224r1:E">
+  <data key="d0">secp224r1:E</data>
+  <data key="d1">bd71344799d5c7fcdc45b59fa3b9ab8f6a948bc5</data>
+  <data key="d2">224</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls12</data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="secp384r1:E">
+  <data key="d0">secp384r1:E</data>
+  <data key="d1">a335926aa319a27a1d00896a6773a4827acdac73</data>
+  <data key="d2">384</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="secp521r1:E">
+  <data key="d0">secp521r1:E</data>
+  <data key="d1">d09e8800291cb85396cc6717393284aaa0da64ba</data>
+  <data key="d2">521</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime192v1:E">
+  <data key="d0">prime192v1:E</data>
+  <data key="d1">3045ae6fc8422f64ed579528d38120eae12196d5</data>
+  <data key="d2">192</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime192v2:E">
+  <data key="d0">prime192v2:E</data>
+  <data key="d1">31a92ee2029fd10d901b113e990710f0d21ac6b6</data>
+  <data key="d2">192</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime192v3:E">
+  <data key="d0">prime192v3:E</data>
+  <data key="d1">c469684435deb378c4b65ca9591e2a5763059a2e</data>
+  <data key="d2">192</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime239v1:E">
+  <data key="d0">prime239v1:E</data>
+  <data key="d1">e43bb460f0b80cc0c0b075798e948060f8321b7d</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime239v2:E">
+  <data key="d0">prime239v2:E</data>
+  <data key="d1">e8b4011604095303ca3b8099982be09fcb9ae616</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime239v3:E">
+  <data key="d0">prime239v3:E</data>
+  <data key="d1">7d7374168ffe3471b60a857686a19475d3bfa2ff</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="prime256v1:E">
+  <data key="d0">prime256v1:E</data>
+  <data key="d1">c49d360886e704936a6678e1139d26b7819f7e90</data>
+  <data key="d2">256</data>
+  <data key="d3">prime</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="sect113r1:E">
+  <data key="d0">sect113r1:E</data>
+  <data key="d1">10e723ab14d696e6768756151756febf8fcb49a9</data>
+  <data key="d2">113</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls4</data>
+  <data key="d6">36</data>
+  <data key="d7">10e723ab16febf8fcb49a9</data>
+</node>
+<node id="sect113r2:E">
+  <data key="d0">sect113r2:E</data>
+  <data key="d1">10c0fb15760860def1eef4d696e676875615175d</data>
+  <data key="d2">113</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">84</data>
+  <data key="d7">10c0fb15760860def1eefd</data>
+</node>
+<node id="sect131r1:E">
+  <data key="d0">sect131r1:E</data>
+  <data key="d1">4d696e676875615175985bd3adbada21b43a97e2</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">0</data>
+  <data key="d7">985bd3adbada21b43a97e2</data>
+</node>
+<node id="sect131r2:E">
+  <data key="d0">sect131r2:E</data>
+  <data key="d1">985bd3adbad4d696e676875615175a21b43a97e3</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">985bd3adbada21b43a97e3</data>
+</node>
+<node id="sect163r1:E">
+  <data key="d0">sect163r1:E</data>
+  <data key="d1">24b7b137c8a14d696e6768756151756fd0da2e5c</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">24b7b137c8a16fd0da2e5c</data>
+</node>
+<node id="sect163r2:E">
+  <data key="d0">sect163r2:E</data>
+  <data key="d1">85e25bfe5c86226cdb12016f7553f9d0e693a268</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="sect193r1:E">
+  <data key="d0">sect193r1:E</data>
+  <data key="d1">103faec74d696e676875615175777fc5b191ef30</data>
+  <data key="d2">193</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">103faec7777fc5b191ef30</data>
+</node>
+<node id="sect193r2:E">
+  <data key="d0">sect193r2:E</data>
+  <data key="d1">10b7b4d696e676875615175137c8a16fd0da2211</data>
+  <data key="d2">193</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">10b7b137c8a16fd0da2211</data>
+</node>
+<node id="sect233r1:E">
+  <data key="d0">sect233r1:E</data>
+  <data key="d1">74d59ff07f6b413d0ea14b344b20a2db049b50c3</data>
+  <data key="d2">233</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls11</data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="sect283r1:E">
+  <data key="d0">sect283r1:E</data>
+  <data key="d1">77e2b07370eb0f832a6dd5b62dfc88cd06bb84be</data>
+  <data key="d2">283</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="sect409r1:E">
+  <data key="d0">sect409r1:E</data>
+  <data key="d1">4099b5a457f9d69f79213d094c4bcd4d4262210b</data>
+  <data key="d2">409</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="sect571r1:E">
+  <data key="d0">sect571r1:E</data>
+  <data key="d1">2aa058f73a0e33ab486b0f610410c53a7f132310</data>
+  <data key="d2">571</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d8"></data>
+  <data key="d7"></data>
+</node>
+<node id="c2pnb163v1:E">
+  <data key="d0">c2pnb163v1:E</data>
+  <data key="d1">d2c0fb15760860def1eef4d696e6768756151754</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5">wap-wsg-idm-ecid-wtls5</data>
+  <data key="d6">84</data>
+  <data key="d7">d2c0fb15760860def1eef4</data>
+</node>
+<node id="c2pnb163v2:E">
+  <data key="d0">c2pnb163v2:E</data>
+  <data key="d1">53814c050d44d696e67687561517580ca4e29ffd</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">53814c050d480ca4e29ffd</data>
+</node>
+<node id="c2pnb163v3:E">
+  <data key="d0">c2pnb163v3:E</data>
+  <data key="d1">50cbf1d95ca94d696e676875615175f16a36a3b8</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">50cbf1d95ca9f16a36a3b8</data>
+</node>
+<node id="c2tnb191v1:E">
+  <data key="d0">c2tnb191v1:E</data>
+  <data key="d1">4e13ca542744d696e67687561517552f279a8c84</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">4e13ca5427452f279a8c84</data>
+</node>
+<node id="c2tnb191v2:E">
+  <data key="d0">c2tnb191v2:E</data>
+  <data key="d1">0871ef2fef24d696e6768756151758bee0d95c15</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">0871ef2fef28bee0d95c15</data>
+</node>
+<node id="c2tnb191v3:E">
+  <data key="d0">c2tnb191v3:E</data>
+  <data key="d1">e053512dc684d696e676875615175067ae786d1f</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">e053512dc68067ae786d1f</data>
+</node>
+<node id="c2tnb239v1:E">
+  <data key="d0">c2tnb239v1:E</data>
+  <data key="d1">d34b9a4d696e676875615175ca71b920bfefb05d</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">d34b9aca71b920bfefb05d</data>
+</node>
+<node id="c2tnb239v2:E">
+  <data key="d0">c2tnb239v2:E</data>
+  <data key="d1">2aa6982fdfa4d696e676875615175d266727277d</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">2aa6982fdfad266727277d</data>
+</node>
+<node id="c2tnb239v3:E">
+  <data key="d0">c2tnb239v3:E</data>
+  <data key="d1">9e076f4d696e676875615175e11e9fdd77f92041</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">9e076fe11e9fdd77f92041</data>
+</node>
+<node id="c2tnb359v1:E">
+  <data key="d0">c2tnb359v1:E</data>
+  <data key="d1">2b354920b724d696e67687561517585ba1332dc6</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">2b354920b7285ba1332dc6</data>
+</node>
+<node id="c2onb191v4:E">
+  <data key="d0">c2onb191v4:E</data>
+  <data key="d1">a399387eae54d696e6768756151750e58b416d57</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">X9.62-1998 Annex J.4</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">a399387eae50e58b416d57</data>
+</node>
+<node id="c2onb191v5:E">
+  <data key="d0">c2onb191v5:E</data>
+  <data key="d1">2d88f7bc545794d696e676875615175973391555</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">X9.62-1998 Annex J.4</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">2d88f7bc54579973391555</data>
+</node>
+<node id="c2onb239v4:E">
+  <data key="d0">c2onb239v4:E</data>
+  <data key="d1">f851638cfa4d696e67687561517556513841bfac</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">X9.62-1998 Annex J.4</data>
+  <data key="d5"></data>
+  <data key="d6">40</data>
+  <data key="d7">f851638cfa56513841bfac</data>
+</node>
+<node id="c2onb239v5:E">
+  <data key="d0">c2onb239v5:E</data>
+  <data key="d1">2c04f44d696e676875615175c586b41f6ca150c9</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">X9.62-1998 Annex J.4</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">2c04f4c586b41f6ca150c9</data>
+</node>
+<node id="ECC2-79:E">
+  <data key="d0">ECC2-79:E</data>
+  <data key="d1">d3e5d53a4d696e6768756151757779b8379ac409</data>
+  <data key="d2">79</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">d3e5d53a7779b8379ac409</data>
+</node>
+<node id="ECC2-79:P">
+  <data key="d0">ECC2-79:P</data>
+  <data key="d1">50cbf1d95ca94d696e676875615175f16a36a3b1</data>
+  <data key="d2">79</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">50cbf1d95ca9f16a36a3b1</data>
+</node>
+<node id="ECC2-79:Q">
+  <data key="d0">ECC2-79:Q</data>
+  <data key="d1">4ec95934d696e6768756151756d5d2a8fcd02e68</data>
+  <data key="d2">79</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">28</data>
+  <data key="d7">4ec95936d5d2a8fcd02e68</data>
+</node>
+<node id="ECC2-89:E">
+  <data key="d0">ECC2-89:E</data>
+  <data key="d1">f1dcca0ff8b74d696e6768756151754bb21cd49c</data>
+  <data key="d2">89</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">f1dcca0ff8b74bb21cd49c</data>
+</node>
+<node id="ECC2-89:P">
+  <data key="d0">ECC2-89:P</data>
+  <data key="d1">ee37e55134d696e67687561517502be99063a9f7</data>
+  <data key="d2">89</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">ee37e551302be99063a9f7</data>
+</node>
+<node id="ECC2-89:Q">
+  <data key="d0">ECC2-89:Q</data>
+  <data key="d1">fd26a4d696e676875615175e8b00abb8d1ea4015</data>
+  <data key="d2">89</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">fd26ae8b00abb8d1ea4015</data>
+</node>
+<node id="ECC2-97:E">
+  <data key="d0">ECC2-97:E</data>
+  <data key="d1">2b354920b724d696e67687561517585ba1332dc8</data>
+  <data key="d2">97</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">2b354920b7285ba1332dc8</data>
+</node>
+<node id="ECC2-97:P">
+  <data key="d0">ECC2-97:P</data>
+  <data key="d1">21bd8eaf4d696e676875615175bd8678e00a46b2</data>
+  <data key="d2">97</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">21bd8eafbd8678e00a46b2</data>
+</node>
+<node id="ECC2-97:Q">
+  <data key="d0">ECC2-97:Q</data>
+  <data key="d1">315ada964d696e67687561517535fa24cbf48397</data>
+  <data key="d2">97</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">315ada9635fa24cbf48397</data>
+</node>
+<node id="ECC2K-95:P">
+  <data key="d0">ECC2K-95:P</data>
+  <data key="d1">50cbf1d95ca94d696e676875615175f16a36a3b8</data>
+  <data key="d2">97</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">50cbf1d95ca9f16a36a3b8</data>
+</node>
+<node id="ECC2K-95:Q">
+  <data key="d0">ECC2K-95:Q</data>
+  <data key="d1">4d696e67687561517503727226fee987e96a11fc</data>
+  <data key="d2">97</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">0</data>
+  <data key="d7">03727226fee987e96a11fc</data>
+</node>
+<node id="ECC2-109:E">
+  <data key="d0">ECC2-109:E</data>
+  <data key="d1">4d696e67687561517503727226fee987e96a11fd</data>
+  <data key="d2">109</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">0</data>
+  <data key="d7">03727226fee987e96a11fd</data>
+</node>
+<node id="ECC2-109:P">
+  <data key="d0">ECC2-109:P</data>
+  <data key="d1">1dd8f2c784d696e676875615175a36ef3f72194e</data>
+  <data key="d2">109</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">1dd8f2c78a36ef3f72194e</data>
+</node>
+<node id="ECC2-109:Q">
+  <data key="d0">ECC2-109:Q</data>
+  <data key="d1">a57c94df4d696e676875615175e8b4864bc74ffb</data>
+  <data key="d2">109</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">a57c94dfe8b4864bc74ffb</data>
+</node>
+<node id="ECC2K-108:P">
+  <data key="d0">ECC2K-108:P</data>
+  <data key="d1">078ab94284d696e676875615175a36ef3f7298e2</data>
+  <data key="d2">109</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">078ab9428a36ef3f7298e2</data>
+</node>
+<node id="ECC2K-108:Q">
+  <data key="d0">ECC2K-108:Q</data>
+  <data key="d1">176894df4d696e676875615175e8b4864bc74261</data>
+  <data key="d2">109</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">176894dfe8b4864bc74261</data>
+</node>
+<node id="ECC2-131:E">
+  <data key="d0">ECC2-131:E</data>
+  <data key="d1">8950783d4d696e6768756151750a673271ea86e3</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">8950783d0a673271ea86e3</data>
+</node>
+<node id="ECC2-131:P">
+  <data key="d0">ECC2-131:P</data>
+  <data key="d1">b55555555554d696e67687561517586aa17bf3f4</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">b555555555586aa17bf3f4</data>
+</node>
+<node id="ECC2-131:Q">
+  <data key="d0">ECC2-131:Q</data>
+  <data key="d1">19d059ffe6124d696e6768756151756506a34421</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">19d059ffe6126506a34421</data>
+</node>
+<node id="ECC2K-130:P">
+  <data key="d0">ECC2K-130:P</data>
+  <data key="d1">092fe1a89014d696e67687561517586aa17bf123</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">092fe1a890186aa17bf123</data>
+</node>
+<node id="ECC2K-130:Q">
+  <data key="d0">ECC2K-130:Q</data>
+  <data key="d1">328d0ae9e6124d696e6768756151756506a34a25</data>
+  <data key="d2">131</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">328d0ae9e6126506a34a25</data>
+</node>
+<node id="ECC2-163:E">
+  <data key="d0">ECC2-163:E</data>
+  <data key="d1">d2c0fb15760860def1eef4d696e6768756151754</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">84</data>
+  <data key="d7">d2c0fb15760860def1eef4</data>
+</node>
+<node id="ECC2-163:P">
+  <data key="d0">ECC2-163:P</data>
+  <data key="d1">c368944d696e676875615175ff31c825cc82534a</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">c36894ff31c825cc82534a</data>
+</node>
+<node id="ECC2-163:Q">
+  <data key="d0">ECC2-163:Q</data>
+  <data key="d1">dfd5f8e2e38f4d696e676875615175f3b5115321</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">dfd5f8e2e38ff3b5115321</data>
+</node>
+<node id="ECC2K-163:P">
+  <data key="d0">ECC2K-163:P</data>
+  <data key="d1">4d696e67687561517503727226fee987e96a11fd</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">0</data>
+  <data key="d7">03727226fee987e96a11fd</data>
+</node>
+<node id="ECC2K-163:Q">
+  <data key="d0">ECC2K-163:Q</data>
+  <data key="d1">6ba575158bdaf0d9694d696e67687561517574bb</data>
+  <data key="d2">163</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">72</data>
+  <data key="d7">6ba575158bdaf0d96974bb</data>
+</node>
+<node id="ECC2-191:E">
+  <data key="d0">ECC2-191:E</data>
+  <data key="d1">4e13ca542744d696e67687561517552f279a8c84</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">4e13ca5427452f279a8c84</data>
+</node>
+<node id="ECC2-191:P">
+  <data key="d0">ECC2-191:P</data>
+  <data key="d1">fd6f9c5155b4d696e676875615175bb2bbbeb67b</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">fd6f9c5155bbb2bbbeb67b</data>
+</node>
+<node id="ECC2-191:Q">
+  <data key="d0">ECC2-191:Q</data>
+  <data key="d1">77733a8fc54d696e67687561517539f6feb6390c</data>
+  <data key="d2">191</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">40</data>
+  <data key="d7">77733a8fc539f6feb6390c</data>
+</node>
+<node id="ECC2-238:E">
+  <data key="d0">ECC2-238:E</data>
+  <data key="d1">d34b9a4d696e676875615175ca71b920bfefb05d</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">24</data>
+  <data key="d7">d34b9aca71b920bfefb05d</data>
+</node>
+<node id="ECC2-238:P">
+  <data key="d0">ECC2-238:P</data>
+  <data key="d1">f7930de1c514d696e67687561517515535eaea7e</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">f7930de1c5115535eaea7e</data>
+</node>
+<node id="ECC2-238:Q">
+  <data key="d0">ECC2-238:Q</data>
+  <data key="d1">315ada964d696e67687561517535fa24cbf48396</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">315ada9635fa24cbf48396</data>
+</node>
+<node id="ECC2K-238:P">
+  <data key="d0">ECC2K-238:P</data>
+  <data key="d1">d9037bb32e4d696e6768756151757738894ae594</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">40</data>
+  <data key="d7">d9037bb32e7738894ae594</data>
+</node>
+<node id="ECC2K-238:Q">
+  <data key="d0">ECC2K-238:Q</data>
+  <data key="d1">2ac709c3e56ad814d696e676875615175551f2ec</data>
+  <data key="d2">239</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">60</data>
+  <data key="d7">2ac709c3e56ad81551f2ec</data>
+</node>
+<node id="ECC2-353:E">
+  <data key="d0">ECC2-353:E</data>
+  <data key="d1">2b354920b724d696e67687561517585ba1332dc6</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">2b354920b7285ba1332dc6</data>
+</node>
+<node id="ECC2-353:P">
+  <data key="d0">ECC2-353:P</data>
+  <data key="d1">1dd8f2c784d696e676875615175a36ef3f721942</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">1dd8f2c78a36ef3f721942</data>
+</node>
+<node id="ECC2-353:Q">
+  <data key="d0">ECC2-353:Q</data>
+  <data key="d1">a57c94df4d696e676875615175e8b4864bc74ff8</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">a57c94dfe8b4864bc74ff8</data>
+</node>
+<node id="ECC2K-358:P">
+  <data key="d0">ECC2K-358:P</data>
+  <data key="d1">91cb22c784d696e676875615175a36ef670d2fb1</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">91cb22c78a36ef670d2fb1</data>
+</node>
+<node id="ECC2K-358:Q">
+  <data key="d0">ECC2K-358:Q</data>
+  <data key="d1">90fa2bdf4d696e676875615175e8b4864bc74aa5</data>
+  <data key="d2">359</data>
+  <data key="d3">binary</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">90fa2bdfe8b4864bc74aa5</data>
+</node>
+<node id="ECCp-79:E">
+  <data key="d0">ECCp-79:E</data>
+  <data key="d1">3409c5c7e50ff4d696e67687561517552df2b489</data>
+  <data key="d2">79</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">3409c5c7e50ff52df2b489</data>
+</node>
+<node id="ECCp-79:P">
+  <data key="d0">ECCp-79:P</data>
+  <data key="d1">1fd36f3c978d0398eab24d696e67687561517593</data>
+  <data key="d2">79</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">80</data>
+  <data key="d7">1fd36f3c978d0398eab293</data>
+</node>
+<node id="ECCp-79:Q">
+  <data key="d0">ECCp-79:Q</data>
+  <data key="d1">37a5b90a4d696e676875615175d52727640cfca6</data>
+  <data key="d2">79</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">37a5b90ad52727640cfca6</data>
+</node>
+<node id="ECCp-89:E">
+  <data key="d0">ECCp-89:E</data>
+  <data key="d1">a9acf4d696e676875615175c32c58c7b47cdbbd7</data>
+  <data key="d2">89</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">a9acfc32c58c7b47cdbbd7</data>
+</node>
+<node id="ECCp-89:P">
+  <data key="d0">ECCp-89:P</data>
+  <data key="d1">a7663810665aef4d696e676875615175eaf5e109</data>
+  <data key="d2">89</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">56</data>
+  <data key="d7">a7663810665aefeaf5e109</data>
+</node>
+<node id="ECCp-89:Q">
+  <data key="d0">ECCp-89:Q</data>
+  <data key="d1">98bce9af94d696e67687561517592ec57621252b</data>
+  <data key="d2">89</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">36</data>
+  <data key="d7">98bce9af992ec57621252b</data>
+</node>
+<node id="ECCp-97:E">
+  <data key="d0">ECCp-97:E</data>
+  <data key="d1">c85cb6971a944d696e676875615175427a522231</data>
+  <data key="d2">97</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">c85cb6971a94427a522231</data>
+</node>
+<node id="ECCp-97:P">
+  <data key="d0">ECCp-97:P</data>
+  <data key="d1">2a8a34d696e6768756151750198182622266f335</data>
+  <data key="d2">97</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">2a8a30198182622266f335</data>
+</node>
+<node id="ECCp-97:Q">
+  <data key="d0">ECCp-97:Q</data>
+  <data key="d1">df7374d696e676875615175601ceeabc0c476f92</data>
+  <data key="d2">97</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">df737601ceeabc0c476f92</data>
+</node>
+<node id="ECCp-109:E">
+  <data key="d0">ECCp-109:E</data>
+  <data key="d1">1a4d696e676875615175f8dc47334a5eeda1c34c</data>
+  <data key="d2">109</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">8</data>
+  <data key="d7">1af8dc47334a5eeda1c34c</data>
+</node>
+<node id="ECCp-109:P">
+  <data key="d0">ECCp-109:P</data>
+  <data key="d1">2409c5c7e50ff4d696e67687561517552df2b48c</data>
+  <data key="d2">109</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">2409c5c7e50ff52df2b48c</data>
+</node>
+<node id="ECCp-109:Q">
+  <data key="d0">ECCp-109:Q</data>
+  <data key="d1">2cc6f5da1dba34d696e676875615175d2d30bdf2</data>
+  <data key="d2">109</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">2cc6f5da1dba3d2d30bdf2</data>
+</node>
+<node id="ECCp-131:E">
+  <data key="d0">ECCp-131:E</data>
+  <data key="d1">ecf764d696e67687561517580574480900c4742c</data>
+  <data key="d2">131</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">20</data>
+  <data key="d7">ecf7680574480900c4742c</data>
+</node>
+<node id="ECCp-131:P">
+  <data key="d0">ECCp-131:P</data>
+  <data key="d1">232881dfcf57e4d696e676875615175d990b21a7</data>
+  <data key="d2">131</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">232881dfcf57ed990b21a7</data>
+</node>
+<node id="ECCp-131:Q">
+  <data key="d0">ECCp-131:Q</data>
+  <data key="d1">2773e8f6e4ae54d696e67687561517552ea42393</data>
+  <data key="d2">131</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">2773e8f6e4ae552ea42393</data>
+</node>
+<node id="ECCp-163:E">
+  <data key="d0">ECCp-163:E</data>
+  <data key="d1">3385592886ab4d696e676875615175935f3ca3e1</data>
+  <data key="d2">163</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">48</data>
+  <data key="d7">3385592886ab935f3ca3e1</data>
+</node>
+<node id="ECCp-163:P">
+  <data key="d0">ECCp-163:P</data>
+  <data key="d1">e52f9c2966f3ac36d35d24d696e6768756151758</data>
+  <data key="d2">163</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">84</data>
+  <data key="d7">e52f9c2966f3ac36d35d28</data>
+</node>
+<node id="ECCp-163:Q">
+  <data key="d0">ECCp-163:Q</data>
+  <data key="d1">2e81eb8ad34e204d696e676875615175bc8a5026</data>
+  <data key="d2">163</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">56</data>
+  <data key="d7">2e81eb8ad34e20bc8a5026</data>
+</node>
+<node id="ECCp-191:E">
+  <data key="d0">ECCp-191:E</data>
+  <data key="d1">d154d696e676875615175c7f08129a535275a092</data>
+  <data key="d2">191</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">12</data>
+  <data key="d7">d15c7f08129a535275a092</data>
+</node>
+<node id="ECCp-191:P">
+  <data key="d0">ECCp-191:P</data>
+  <data key="d1">17a5b90a4d696e676875615175d52727640cfca6</data>
+  <data key="d2">191</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">32</data>
+  <data key="d7">17a5b90ad52727640cfca6</data>
+</node>
+<node id="ECCp-191:Q">
+  <data key="d0">ECCp-191:Q</data>
+  <data key="d1">f14c7505f2fd4284d696e676875615175d8675f1</data>
+  <data key="d2">191</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">60</data>
+  <data key="d7">f14c7505f2fd428d8675f1</data>
+</node>
+<node id="ECCp-239:E">
+  <data key="d0">ECCp-239:E</data>
+  <data key="d1">90298f17f124d696e676875615175c45e53fc75e</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">90298f17f12c45e53fc75e</data>
+</node>
+<node id="ECCp-239:P">
+  <data key="d0">ECCp-239:P</data>
+  <data key="d1">f32881dfcf57e4d696e676875615175d990b21a7</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">f32881dfcf57ed990b21a7</data>
+</node>
+<node id="ECCp-239:Q">
+  <data key="d0">ECCp-239:Q</data>
+  <data key="d1">e773e8f6e4ae54d696e67687561517552ea42392</data>
+  <data key="d2">239</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">e773e8f6e4ae552ea42392</data>
+</node>
+<node id="ECCp-359:E">
+  <data key="d0">ECCp-359:E</data>
+  <data key="d1">c421f029d47b02c4d696e676875615175adc6719</data>
+  <data key="d2">359</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">60</data>
+  <data key="d7">c421f029d47b02cadc6719</data>
+</node>
+<node id="ECCp-359:P">
+  <data key="d0">ECCp-359:P</data>
+  <data key="d1">be8df98b862664d696e6768756151756e8e60912</data>
+  <data key="d2">359</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">52</data>
+  <data key="d7">be8df98b862666e8e60912</data>
+</node>
+<node id="ECCp-359:Q">
+  <data key="d0">ECCp-359:Q</data>
+  <data key="d1">b3814c050d44d696e67687561517580ca4e29ff5</data>
+  <data key="d2">359</data>
+  <data key="d3">prime</data>
+  <data key="d4">Certicom Curves List</data>
+  <data key="d5"></data>
+  <data key="d6">44</data>
+  <data key="d7">b3814c050d480ca4e29ff5</data>
+</node>
+<edge source="sect113r2:E" target="c2pnb163v1:E" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">76 shared flank bits</data>
+</edge>
+<edge source="sect113r2:E" target="ECC2-163:E" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">76 shared flank bits</data>
+</edge>
+<edge source="sect131r1:E" target="sect131r2:E" id="0">
+  <data key="d9">stripped flank</data>
+  <data key="d10">flank Δ=1</data>
+</edge>
+<edge source="sect163r1:E" target="sect193r2:E" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">68 shared flank bits</data>
+</edge>
+<edge source="c2pnb163v1:E" target="ECC2-163:E" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="c2pnb163v1:E" target="ECC2-163:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">163-bit exact</data>
+  <data key="d11">ECC2-163:b</data>
+</edge>
+<edge source="c2pnb163v1:E" target="ECC2-163:E" id="2">
+  <data key="d9">hash match</data>
+  <data key="d10">163-bit exact</data>
+  <data key="d11">c2pnb163v1:b</data>
+</edge>
+<edge source="c2pnb163v1:E" target="ECC2-163:E" id="3">
+  <data key="d9">shared block</data>
+  <data key="d10">160 shared hash bits</data>
+</edge>
+<edge source="c2pnb163v2:E" target="ECCp-359:Q" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">80 shared flank bits</data>
+</edge>
+<edge source="c2pnb163v3:E" target="ECC2-79:P" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=7</data>
+</edge>
+<edge source="c2pnb163v3:E" target="ECC2K-95:P" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="c2pnb163v3:E" target="ECC2K-95:P" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">97-bit exact (outside used bits)</data>
+  <data key="d11">ECC2K-95:Ux</data>
+</edge>
+<edge source="c2tnb191v1:E" target="ECC2-191:E" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="c2tnb191v1:E" target="ECC2-191:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">191-bit exact</data>
+  <data key="d11">ECC2-191:b</data>
+</edge>
+<edge source="c2tnb191v1:E" target="ECC2-191:E" id="2">
+  <data key="d9">hash match</data>
+  <data key="d10">191-bit exact</data>
+  <data key="d11">c2tnb191v1:b</data>
+</edge>
+<edge source="c2tnb191v1:E" target="ECC2-191:E" id="3">
+  <data key="d9">shared block</data>
+  <data key="d10">160 shared hash bits</data>
+</edge>
+<edge source="c2tnb239v1:E" target="ECC2-238:E" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="c2tnb239v1:E" target="ECC2-238:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">239-bit exact</data>
+  <data key="d11">ECC2-238:b</data>
+</edge>
+<edge source="c2tnb239v1:E" target="ECC2-238:E" id="2">
+  <data key="d9">hash match</data>
+  <data key="d10">239-bit exact</data>
+  <data key="d11">c2tnb239v1:b</data>
+</edge>
+<edge source="c2tnb239v1:E" target="ECC2-238:E" id="3">
+  <data key="d9">shared block</data>
+  <data key="d10">79 shared hash bits</data>
+</edge>
+<edge source="c2tnb239v1:E" target="ECC2-238:E" id="4">
+  <data key="d9">shared block</data>
+  <data key="d10">160 shared hash bits</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-97:E" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=2</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-97:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">97-bit exact</data>
+  <data key="d11">ECC2-97:b</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-97:E" id="2">
+  <data key="d9">shared block</data>
+  <data key="d10">97 shared hash bits</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-353:E" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-353:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">359-bit exact</data>
+  <data key="d11">ECC2-353:b</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-353:E" id="2">
+  <data key="d9">hash match</data>
+  <data key="d10">359-bit exact</data>
+  <data key="d11">c2tnb359v1:b</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-353:E" id="3">
+  <data key="d9">shared block</data>
+  <data key="d10">160 shared hash bits</data>
+</edge>
+<edge source="c2tnb359v1:E" target="ECC2-353:E" id="4">
+  <data key="d9">shared block</data>
+  <data key="d10">160 shared hash bits</data>
+</edge>
+<edge source="ECC2-79:P" target="ECC2K-95:P" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=7</data>
+</edge>
+<edge source="ECC2-97:E" target="ECC2-353:E" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=2</data>
+</edge>
+<edge source="ECC2-97:E" target="ECC2-353:E" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">97-bit exact</data>
+  <data key="d11">ECC2-97:b</data>
+</edge>
+<edge source="ECC2-97:E" target="ECC2-353:E" id="2">
+  <data key="d9">shared block</data>
+  <data key="d10">97 shared hash bits</data>
+</edge>
+<edge source="ECC2-97:Q" target="ECC2-238:Q" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=1</data>
+</edge>
+<edge source="ECC2-97:Q" target="ECC2-238:Q" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">97-bit exact</data>
+  <data key="d11">ECC2-97:Vx</data>
+</edge>
+<edge source="ECC2-97:Q" target="ECC2-238:Q" id="2">
+  <data key="d9">shared block</data>
+  <data key="d10">97 shared hash bits</data>
+</edge>
+<edge source="ECC2K-95:Q" target="ECC2-109:E" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=1</data>
+</edge>
+<edge source="ECC2K-95:Q" target="ECC2K-163:P" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=1</data>
+</edge>
+<edge source="ECC2-109:E" target="ECC2K-163:P" id="0">
+  <data key="d9">same seed</data>
+  <data key="d10">Δ=0</data>
+</edge>
+<edge source="ECC2-109:E" target="ECC2K-163:P" id="1">
+  <data key="d9">hash match</data>
+  <data key="d10">109-bit exact (outside used bits)</data>
+  <data key="d11">ECC2-109:b</data>
+</edge>
+<edge source="ECC2-109:P" target="ECC2-353:P" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=12</data>
+</edge>
+<edge source="ECC2-109:Q" target="ECC2-353:Q" id="0">
+  <data key="d9">integer neighbour</data>
+  <data key="d10">Δ=3</data>
+</edge>
+<edge source="ECC2-109:Q" target="ECC2K-108:Q" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">60 shared flank bits</data>
+</edge>
+<edge source="ECC2K-108:Q" target="ECC2-353:Q" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">60 shared flank bits</data>
+</edge>
+<edge source="ECCp-79:E" target="ECCp-109:P" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">80 shared flank bits</data>
+</edge>
+<edge source="ECCp-79:Q" target="ECCp-191:P" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">84 shared flank bits</data>
+</edge>
+<edge source="ECCp-131:P" target="ECCp-239:P" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">84 shared flank bits</data>
+</edge>
+<edge source="ECCp-131:Q" target="ECCp-239:Q" id="0">
+  <data key="d9">edge edit similarity</data>
+  <data key="d10">80 shared flank bits</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,5 @@
+certified 1 28 79228162514264619852469401079 MOV>1024 True
+certified 2 44 79228162514264464603828067969 MOV>1024 True
+ECC2-353 b / ECC2-97 b delta 2 suffix_equal True
+ECC2-238 Vx / ECC2-97 Vx delta 1 suffix_equal True
+ECC2K-163 Ux / ECC2-109 b delta 0 suffix_equal False
