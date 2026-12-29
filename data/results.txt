@@ -1,7 +1,7 @@
 standard names 65 unique domains 61 challenge curves 24
 seeds 108 distinct 102 marker 93 distinct marker 87 targets 255 pairs 5778 near 15 flank 16 edit 10 hash checks 2834395 hits 13 used hits 11 shared blocks 14 components [3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-own Counter({'direct': 102, 'not_reproduced': 5, 'reverse_bits': 1})
-own failures ['sect163r2:E', 'sect233r1:E', 'sect283r1:E', 'sect409r1:E', 'sect571r1:E']
+own Counter({'direct': 102, 'normal_basis': 5, 'reverse_bits': 1})
+own failures []
 NEAR c2pnb163v1:E ECC2-163:E 0
 NEAR ECC2-79:P c2pnb163v3:E 7
 NEAR c2pnb163v3:E ECC2K-95:P 0

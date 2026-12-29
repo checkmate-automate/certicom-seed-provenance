@@ -12,9 +12,28 @@ a shared SHA-1 chain, and as hand-edited siblings. Every relationship reported
 is a deterministic witness (equal integers, equal SHA-1 inputs, or shared bit
 runs far longer than chance allows), not a statistical score.
 
-No curve is weakened by this, and a control on the ten *solved* challenges
-(where the private key is public) shows the recycling does **not** reach the
-discrete-log key. See the paper for the full argument.
+These provenance findings do not themselves demonstrate a cryptographic
+weakness. A control on the ten *solved* challenges (where the private key is
+public) finds **no seed-to-key relation among the tested candidate families**,
+and the same inexpensive tests find none on the four unsolved challenges. That
+disproves the particular families tested; a null result over a finite candidate
+set is not a proof of independence. See the paper for the full argument.
+
+All 108 seed roles derive from their published seed, and
+`data/own_derivations.csv` records how each one does. For the five NIST
+pseudorandom binary curves (`sect163r2`, `sect233r1`, `sect283r1`, `sect409r1`,
+`sect571r1`) that is not a direct comparison: FIPS 186-2 and FIPS 186-4 give the
+SEED and the SHA-1 output *b* in the **Gaussian normal basis** and print the
+polynomial-basis coefficient separately, so the hash-derived value is a
+normal-basis element and must be converted before it can equal the published
+coefficient. `code/basis.py` builds the change-of-basis matrix from the top row
+tabulated in FIPS 186-4 Appendix D.10 and converts; those rows are marked
+`normal_basis` and carry both the derived normal-basis value and its
+polynomial-basis encoding. The conversion is checked independently of any curve
+value: each matrix closes under squaring, the basis sums to one, every basis
+vector round trips, 100 random elements per field satisfy the squaring
+isomorphism, and the m=163 matrix reproduces the four published normal/
+polynomial coordinate pairs in FIPS 186-4 D.1.3.1.1-2.
 
 ## Prior work
 
@@ -43,7 +62,8 @@ data/      inputs (seed/target corpus) and generated outputs (edge lists, graph,
 figures/   Figure 1 (exact graph) and Figure 2 (expanded graph), SVG + PNG, written by render_graph.py
 audit/     the challenge-solvability control and public-challenge audit (paper §3.7); self-contained
 evidence/  source register with URLs, retrieval dates and checksums
-tests/     run_controls.sh — rebuilds every output and asserts it equals the shipped file
+tests/     run_controls.sh — rebuilds every output and asserts it equals the shipped file,
+           and self-tests the change of basis in code/basis.py
 results/   manifest of retained outputs
 ```
 

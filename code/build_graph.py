@@ -1,5 +1,6 @@
 import csv, hashlib, itertools, collections, pathlib, json, re, subprocess, math
 import networkx as nx
+import basis
 R=pathlib.Path(__file__).parent.parent/'data'
 M='4d696e676875615175'; MOD=1<<160
 
@@ -63,11 +64,20 @@ for a,b in itertools.combinations(seeds,2):
   if best and len(best.group())>=15 and abs(diff)>256:edge_edit.append({'source':a,'target':b,'shared_bits':4*len(best.group()),'start_bit':4*best.start(),'shared_hex':f[best.start():best.end()],'hamming':(int(f,16)^int(g,16)).bit_count()})
 write('all_pair_differences.csv',pairs,['source','target','delta','within_256']);write('near_seed_edges.csv',near,['source','target','delta','within_256']);write('flank_edges.csv',flank,['source','target','delta_flank','offset_source','offset_target','delta_raw']);write('edge_edit_matches.csv',edge_edit,['source','target','shared_bits','start_bit','shared_hex','hamming'])
 # Verify self derivation using field width and historical reverse on sect163r1 / B163 as secondary check.
+# For the NIST pseudorandom binary curves FIPS 186-2/4 give SEED and the SHA-1 output b in the
+# Gaussian normal basis and print the polynomial-basis coefficient separately, so the derived value
+# is a normal-basis element and must be converted before it can equal the published one.
+def converted(t,z,m):
+ n=t['id'].split(':')[0]
+ if not n.startswith('sect') or m not in basis.ROWS or 'Polynomial' not in std.get(n,{}):return None
+ return basis.to_polynomial(z,m,int(std[n]['Polynomial'],16))
 for t in targets.values():
  if not t['owner']:continue
  s=seeds[t['owner']]; m=t['bits']; x=int(t['value'],16); z=exp(int(s['seed'],16),m,bool(t['prime_mask']))
- own.append({'seed':s['id'],'parameter':t['id'],'method':'direct' if z==x else 'reverse_bits' if rev(z,m)==x else 'not_reproduced','derived':f'{z:x}','published':t['value']})
-write('own_derivations.csv',own,['seed','parameter','method','derived','published'])
+ c=converted(t,z,m) if z!=x and rev(z,m)!=x else None
+ method='direct' if z==x else 'reverse_bits' if rev(z,m)==x else 'normal_basis' if c==x else 'not_reproduced'
+ own.append({'seed':s['id'],'parameter':t['id'],'method':method,'derived':f'{z:x}','published':t['value'],'converted':f'{c:x}' if c is not None else ''})
+write('own_derivations.csv',own,['seed','parameter','method','derived','published','converted'])
 # Scan each *actual* block chain, without extending arbitrary hundreds of blocks. Full bit windows; mask highest bit only for prime r/coordinates with documented mask.
 hits=[];checks=0;chains={}
 for a,s in seeds.items():

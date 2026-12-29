@@ -4,7 +4,7 @@ Retained outputs, the script that produces each, and SHA-256 prefix. Files marke
 
 | File | Produced by | SHA-256 |
 |---|---|---|
-| `data/results.txt` | `code/build_graph.py` | b1d1fd1bbc8277aa… |
+| `data/results.txt` | `code/build_graph.py` | 2bd0bf3fccf5c7cf… |
 | `data/provenance.graphml` | `code/build_graph.py` | e33af5ed77895057… |
 | `data/provenance.dot` | `code/build_graph.py` | 0a66a1f7f2cbf44e… |
 | `data/near_seed_edges.csv` | `code/build_graph.py` | c41ed1259ff434b7… |
@@ -14,7 +14,7 @@ Retained outputs, the script that produces each, and SHA-256 prefix. Files marke
 | `data/edge_edit_matches.csv` | `code/build_graph.py` | 6fc449870d6e6825… |
 | `data/components.csv` | `code/build_graph.py` | 3fd6c6ee8eaafeeb… |
 | `data/all_pair_differences.csv` | `code/build_graph.py` | 0fe8c63696e2c1aa… |
-| `data/own_derivations.csv` | `code/build_graph.py` | 8846b3c16f7f03a7… |
+| `data/own_derivations.csv` | `code/build_graph.py` | feaae44807cb8d8a… |
 | `figures/figure1_exact_provenance.svg` | `code/render_graph.py` | 72e99e333aee8e99… |
 | `figures/figure2_expanded_provenance.svg` | `code/render_graph.py` | 41567821d39b9147… |
 | `figures/figure1_exact_provenance.png` | `code/render_graph.py (rsvg-convert)` | ebc4a7c8f3910345… |
